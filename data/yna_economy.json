@@ -1,8 +1,38 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1796432818,
+  "updated_at_unix": 1796462370,
   "items": [
+    {
+      "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+      "link": "https://www.yna.co.kr/view/AKR20261205035000030",
+      "pubDate": "Sat, 5 Dec 2026 14:33:05 +0900"
+    },
+    {
+      "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205021000030",
+      "pubDate": "Sat, 5 Dec 2026 14:00:01 +0900"
+    },
+    {
+      "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+      "pubDate": "Sat, 5 Dec 2026 11:11:05 +0900"
+    },
+    {
+      "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+      "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+      "pubDate": "Sat, 5 Dec 2026 10:49:56 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+      "pubDate": "Sat, 5 Dec 2026 10:30:01 +0900"
+    },
+    {
+      "title": "화천군, 캄보디아와 계절근로자 협약…농촌 인력난 해소",
+      "link": "https://www.yna.co.kr/view/AKR20261204135400062",
+      "pubDate": "Sat, 5 Dec 2026 10:10:00 +0900"
+    },
     {
       "title": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
       "link": "https://www.yna.co.kr/view/AKR20261204044800061",
@@ -122,36 +152,6 @@
       "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
       "link": "https://www.yna.co.kr/view/AKR20261204147300011",
       "pubDate": "Fri, 4 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261204035451065",
-      "pubDate": "Fri, 4 Dec 2026 17:50:31 +0900"
-    },
-    {
-      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-      "link": "https://www.yna.co.kr/view/AKR20261204156900002",
-      "pubDate": "Fri, 4 Dec 2026 17:47:42 +0900"
-    },
-    {
-      "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-      "link": "https://www.yna.co.kr/view/AKR20261204155900002",
-      "pubDate": "Fri, 4 Dec 2026 17:42:09 +0900"
-    },
-    {
-      "title": "보조금 받고 폐업·사업 미이행…영월군, 지원기업 일제 점검",
-      "link": "https://www.yna.co.kr/view/AKR20261204155000062",
-      "pubDate": "Fri, 4 Dec 2026 17:39:19 +0900"
-    },
-    {
-      "title": "다시 문 연 영월 상동광산…2030년 고용 300명 이상 목표",
-      "link": "https://www.yna.co.kr/view/AKR20261204154100062",
-      "pubDate": "Fri, 4 Dec 2026 17:32:39 +0900"
-    },
-    {
-      "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
-      "link": "https://www.yna.co.kr/view/AKR20261204152700003",
-      "pubDate": "Fri, 4 Dec 2026 17:30:10 +0900"
     }
   ]
 }
