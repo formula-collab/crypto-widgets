@@ -1,8 +1,68 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1796986675,
+  "updated_at_unix": 1797047737,
   "items": [
+    {
+      "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261212030700051",
+      "pubDate": "Sat, 12 Dec 2026 12:22:24 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261212025000011",
+      "pubDate": "Sat, 12 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+      "link": "https://www.yna.co.kr/view/AKR20261211175600003",
+      "pubDate": "Sat, 12 Dec 2026 09:05:00 +0900"
+    },
+    {
+      "title": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
+      "link": "https://www.yna.co.kr/view/AKR20261211174900002",
+      "pubDate": "Sat, 12 Dec 2026 09:00:02 +0900"
+    },
+    {
+      "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+      "link": "https://www.yna.co.kr/view/AKR20261212017300002",
+      "pubDate": "Sat, 12 Dec 2026 08:27:47 +0900"
+    },
+    {
+      "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+      "link": "https://www.yna.co.kr/view/AKR20261212019100009",
+      "pubDate": "Sat, 12 Dec 2026 08:16:45 +0900"
+    },
+    {
+      "title": "양평 양근대교 4차로 확장공사 본격화…2030년 4월 준공",
+      "link": "https://www.yna.co.kr/view/AKR20261211129300061",
+      "pubDate": "Sat, 12 Dec 2026 08:00:09 +0900"
+    },
+    {
+      "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+      "link": "https://www.yna.co.kr/view/AKR20261211096200056",
+      "pubDate": "Sat, 12 Dec 2026 08:00:05 +0900"
+    },
+    {
+      "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+      "link": "https://www.yna.co.kr/view/AKR20261211158000003",
+      "pubDate": "Sat, 12 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
+      "link": "https://www.yna.co.kr/view/AKR20261211077000030",
+      "pubDate": "Sat, 12 Dec 2026 07:00:08 +0900"
+    },
+    {
+      "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
+      "link": "https://www.yna.co.kr/view/AKR20261211072100030",
+      "pubDate": "Sat, 12 Dec 2026 07:00:06 +0900"
+    },
+    {
+      "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+      "link": "https://www.yna.co.kr/view/AKR20261211105800003",
+      "pubDate": "Sat, 12 Dec 2026 06:01:01 +0900"
+    },
     {
       "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
       "link": "https://www.yna.co.kr/view/AKR20261211174500003",
@@ -92,66 +152,6 @@
       "title": "ABL생명 후순위채 수요예측 700억 모집에 2천억 참여",
       "link": "https://www.yna.co.kr/view/AKR20261211148100008",
       "pubDate": "Fri, 11 Dec 2026 17:00:53 +0900"
-    },
-    {
-      "title": "농식품부, 농촌 인력난 해소 우수사례 13곳 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261211071500030",
-      "pubDate": "Fri, 11 Dec 2026 17:00:01 +0900"
-    },
-    {
-      "title": "경기도 3기 신도기 광역교통대책 93% 아직도 '착공 전'",
-      "link": "https://www.yna.co.kr/view/AKR20261211147100061",
-      "pubDate": "Fri, 11 Dec 2026 16:58:37 +0900"
-    },
-    {
-      "title": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261211142800002",
-      "pubDate": "Fri, 11 Dec 2026 16:51:52 +0900"
-    },
-    {
-      "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261211142451008",
-      "pubDate": "Fri, 11 Dec 2026 16:48:14 +0900"
-    },
-    {
-      "title": "[동정] 남재헌 해수부 차관, 패류 업계와 현장 간담회",
-      "link": "https://www.yna.co.kr/view/AKR20261211140100030",
-      "pubDate": "Fri, 11 Dec 2026 16:43:19 +0900"
-    },
-    {
-      "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
-      "link": "https://www.yna.co.kr/view/AKR20261211142400008",
-      "pubDate": "Fri, 11 Dec 2026 16:40:15 +0900"
-    },
-    {
-      "title": "'신생아 특별공급 당첨' 부부도 출산시 한번 더 특공 신청 가능",
-      "link": "https://www.yna.co.kr/view/AKR20261211136700001",
-      "pubDate": "Fri, 11 Dec 2026 16:36:41 +0900"
-    },
-    {
-      "title": "정부, 마약 예방 캠페인…\"마약류 위험성 알린다\"",
-      "link": "https://www.yna.co.kr/view/AKR20261211139400017",
-      "pubDate": "Fri, 11 Dec 2026 16:33:51 +0900"
-    },
-    {
-      "title": "전주기전대, 부안서 로코페스타…농생명 연계 치유 콘텐츠 개발",
-      "link": "https://www.yna.co.kr/view/AKR20261211135700055",
-      "pubDate": "Fri, 11 Dec 2026 16:20:05 +0900"
-    },
-    {
-      "title": "춘천시, 한림성심대·베베쿡과 '푸드테크' 육성 협약",
-      "link": "https://www.yna.co.kr/view/AKR20261211135500062",
-      "pubDate": "Fri, 11 Dec 2026 16:19:22 +0900"
-    },
-    {
-      "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261211046351008",
-      "pubDate": "Fri, 11 Dec 2026 16:18:38 +0900"
-    },
-    {
-      "title": "'미국 광통신 기업 투자' 등 ETF 4종, 오는 15일 신규 상장",
-      "link": "https://www.yna.co.kr/view/AKR20261211134500008",
-      "pubDate": "Fri, 11 Dec 2026 16:10:46 +0900"
     }
   ]
 }
