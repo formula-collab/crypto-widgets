@@ -1,8 +1,23 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797047737,
+  "updated_at_unix": 1797102304,
   "items": [
+    {
+      "title": "개발협력학회 동계학술대회…\"지역 주체성·현장 중심 연대로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261212043500371",
+      "pubDate": "Sat, 12 Dec 2026 18:32:04 +0900"
+    },
+    {
+      "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
+      "link": "https://www.yna.co.kr/view/AKR20261212036100055",
+      "pubDate": "Sat, 12 Dec 2026 15:22:59 +0900"
+    },
+    {
+      "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+      "link": "https://www.yna.co.kr/view/AKR20261211175700002",
+      "pubDate": "Sat, 12 Dec 2026 13:00:01 +0900"
+    },
     {
       "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
       "link": "https://www.yna.co.kr/view/AKR20261212030700051",
@@ -137,21 +152,6 @@
       "title": "강원랜드, 올해 2차 신입직원 50명 공개채용",
       "link": "https://www.yna.co.kr/view/AKR20261211153300062",
       "pubDate": "Fri, 11 Dec 2026 17:23:19 +0900"
-    },
-    {
-      "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261211129951002",
-      "pubDate": "Fri, 11 Dec 2026 17:15:36 +0900"
-    },
-    {
-      "title": "[동정] 노동진 수협회장, 주한 베트남 대사 감사패 받아",
-      "link": "https://www.yna.co.kr/view/AKR20261211148700030",
-      "pubDate": "Fri, 11 Dec 2026 17:06:04 +0900"
-    },
-    {
-      "title": "ABL생명 후순위채 수요예측 700억 모집에 2천억 참여",
-      "link": "https://www.yna.co.kr/view/AKR20261211148100008",
-      "pubDate": "Fri, 11 Dec 2026 17:00:53 +0900"
     }
   ]
 }
