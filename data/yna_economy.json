@@ -1,8 +1,93 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797435060,
+  "updated_at_unix": 1797461318,
   "items": [
+    {
+      "title": "중구 \"'한양 수도성곽' 세계유산 등재신청 철회하라\"",
+      "link": "https://www.yna.co.kr/view/AKR20261217021900004",
+      "pubDate": "Thu, 17 Dec 2026 07:40:53 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261217016800011",
+      "pubDate": "Thu, 17 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "title": "좁아진 취업문…신규채용 일자리 3년 새 70만개 줄었다",
+      "link": "https://www.yna.co.kr/view/AKR20261216186100002",
+      "pubDate": "Thu, 17 Dec 2026 07:25:45 +0900"
+    },
+    {
+      "title": "[2026결산] 노란봉투법 시행·성과급 전쟁…정년연장 합의 불발",
+      "link": "https://www.yna.co.kr/view/AKR20261215152300530",
+      "pubDate": "Thu, 17 Dec 2026 07:11:35 +0900"
+    },
+    {
+      "title": "[2026결산] 강남 잡히니 비강남 뜨고…수도권 주택시장 '북고남저'",
+      "link": "https://www.yna.co.kr/view/AKR20261214171600003",
+      "pubDate": "Thu, 17 Dec 2026 07:11:26 +0900"
+    },
+    {
+      "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다",
+      "link": "https://www.yna.co.kr/view/AKR20261215139300002",
+      "pubDate": "Thu, 17 Dec 2026 07:11:25 +0900"
+    },
+    {
+      "title": "[2026결산] 연합뉴스 선정 10대 국내뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216095400005",
+      "pubDate": "Thu, 17 Dec 2026 07:11:02 +0900"
+    },
+    {
+      "title": "적은 시간 투자하고 큰돈?…온라인 부업 강의 광고 피해 잇따라",
+      "link": "https://www.yna.co.kr/view/AKR20261216140300030",
+      "pubDate": "Thu, 17 Dec 2026 07:10:00 +0900"
+    },
+    {
+      "title": "[우분투칼럼] '오만과 편견' 너머…아프리카 예술·문화의 재발견",
+      "link": "https://www.yna.co.kr/view/AKR20261214129600898",
+      "pubDate": "Thu, 17 Dec 2026 07:00:06 +0900"
+    },
+    {
+      "title": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니",
+      "link": "https://www.yna.co.kr/view/AKR20261216152300518",
+      "pubDate": "Thu, 17 Dec 2026 06:30:01 +0900"
+    },
+    {
+      "title": "건강관리 열풍에 차 마시는 2030…겨울에도 아이스티 '불티'",
+      "link": "https://www.yna.co.kr/view/AKR20261216187400030",
+      "pubDate": "Thu, 17 Dec 2026 06:05:01 +0900"
+    },
+    {
+      "title": "\"청년들, 일·생활 균형 보장되면 중소기업 취업 의향 높아져\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216100900003",
+      "pubDate": "Thu, 17 Dec 2026 06:00:10 +0900"
+    },
+    {
+      "title": "한-중앙아 실질협력 도모…산업부, 정책포럼·수입상담회 개최",
+      "link": "https://www.yna.co.kr/view/AKR20261216168300003",
+      "pubDate": "Thu, 17 Dec 2026 06:00:06 +0900"
+    },
+    {
+      "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+      "link": "https://www.yna.co.kr/view/AKR20261216175900002",
+      "pubDate": "Thu, 17 Dec 2026 06:00:03 +0900"
+    },
+    {
+      "title": "공장 없이 제품 생산…청주에 '제조 창업 공유 공장' 개소",
+      "link": "https://www.yna.co.kr/view/AKR20261216154100030",
+      "pubDate": "Thu, 17 Dec 2026 06:00:03 +0900"
+    },
+    {
+      "title": "한·페루, 스타트업 협력 강화…국장급 회의체 신설",
+      "link": "https://www.yna.co.kr/view/AKR20261216161300030",
+      "pubDate": "Thu, 17 Dec 2026 06:00:01 +0900"
+    },
+    {
+      "title": "창업기업 324곳 키운 서울먹거리창업센터…그린바이오허브 도약",
+      "link": "https://www.yna.co.kr/view/AKR20261216172700004",
+      "pubDate": "Thu, 17 Dec 2026 05:55:01 +0900"
+    },
     {
       "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
       "link": "https://www.yna.co.kr/view/AKR20261216170500008",
@@ -67,91 +152,6 @@
       "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
       "link": "https://www.yna.co.kr/view/AKR20261216163600011",
       "pubDate": "Wed, 16 Dec 2026 18:00:00 +0900"
-    },
-    {
-      "title": "이소영 중기장관 \"中企도 호남 반도체 산단 추진 준비 시작해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216144200030",
-      "pubDate": "Wed, 16 Dec 2026 17:40:53 +0900"
-    },
-    {
-      "title": "[바이오스냅] JW, AI 기반 사업 본격화…엑스탈파이와 국내 독점 계약",
-      "link": "https://www.yna.co.kr/view/AKR20261216167100017",
-      "pubDate": "Wed, 16 Dec 2026 17:40:28 +0900"
-    },
-    {
-      "title": "HLB펩, 120억 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261216162500008",
-      "pubDate": "Wed, 16 Dec 2026 17:26:55 +0900"
-    },
-    {
-      "title": "증권사 유동성 규제 강화…중소형사 포함 49곳 전체 적용",
-      "link": "https://www.yna.co.kr/view/AKR20261216161200002",
-      "pubDate": "Wed, 16 Dec 2026 17:24:00 +0900"
-    },
-    {
-      "title": "금융위원장 \"양극화·고금리 대응…포용·생산적 금융 강화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216158100002",
-      "pubDate": "Wed, 16 Dec 2026 17:20:51 +0900"
-    },
-    {
-      "title": "전북교육청 학교세무사 도입…학생 금융교육 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261216162600055",
-      "pubDate": "Wed, 16 Dec 2026 17:17:21 +0900"
-    },
-    {
-      "title": "주류 도매업 체제 출범 50년…이석홍 회장 \"상생 기반 넓힐 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216132600030",
-      "pubDate": "Wed, 16 Dec 2026 17:17:00 +0900"
-    },
-    {
-      "title": "허영 의원, 민주당 국정감사 우수의원상 7년 연속 수상",
-      "link": "https://www.yna.co.kr/view/AKR20261216157900062",
-      "pubDate": "Wed, 16 Dec 2026 17:06:31 +0900"
-    },
-    {
-      "title": "춘천시·캄보디아 정부, 교통사고 계절근로자 귀국 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261216156800062",
-      "pubDate": "Wed, 16 Dec 2026 17:05:55 +0900"
-    },
-    {
-      "title": "중기부, 내년 '재기 지원 사업' 예산 3천153억원으로 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261216133700030",
-      "pubDate": "Wed, 16 Dec 2026 17:03:32 +0900"
-    },
-    {
-      "title": "증시 반등에 국고채 금리 혼조…3년물 8개월만 최저(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261216153051008",
-      "pubDate": "Wed, 16 Dec 2026 16:57:15 +0900"
-    },
-    {
-      "title": "국고채 금리 혼조세…3년물 연 3.475%",
-      "link": "https://www.yna.co.kr/view/AKR20261216153000008",
-      "pubDate": "Wed, 16 Dec 2026 16:40:18 +0900"
-    },
-    {
-      "title": "관세청, 가족·지인 명의로 숨긴 체납자 가상자산도 추적",
-      "link": "https://www.yna.co.kr/view/AKR20261216150900002",
-      "pubDate": "Wed, 16 Dec 2026 16:39:17 +0900"
-    },
-    {
-      "title": "롯데마트, 기프트카드 시장 진출…내년 1월 매장 판매",
-      "link": "https://www.yna.co.kr/view/AKR20261216138600030",
-      "pubDate": "Wed, 16 Dec 2026 16:31:34 +0900"
-    },
-    {
-      "title": "부산상의·영산대, 관광·마이스 청년취업 활성화 협력",
-      "link": "https://www.yna.co.kr/view/AKR20261216115200051",
-      "pubDate": "Wed, 16 Dec 2026 16:30:00 +0900"
-    },
-    {
-      "title": "[인사] 공정거래위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261216148500002",
-      "pubDate": "Wed, 16 Dec 2026 16:16:43 +0900"
-    },
-    {
-      "title": "강광석 전남광주시의원 \"앰코 반도체 증설에 지역 노동자 배제\"",
-      "link": "https://www.yna.co.kr/view/AKR20261216146700054",
-      "pubDate": "Wed, 16 Dec 2026 16:10:16 +0900"
     }
   ]
 }
