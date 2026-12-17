@@ -1,8 +1,43 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797497979,
+  "updated_at_unix": 1797521945,
   "items": [
+    {
+      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+      "link": "https://www.yna.co.kr/view/AKR20261217186300017",
+      "pubDate": "Thu, 17 Dec 2026 20:53:59 +0900"
+    },
+    {
+      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
+      "link": "https://www.yna.co.kr/view/AKR20261217180900057",
+      "pubDate": "Thu, 17 Dec 2026 19:10:47 +0900"
+    },
+    {
+      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+      "link": "https://www.yna.co.kr/view/AKR20261217176100002",
+      "pubDate": "Thu, 17 Dec 2026 18:31:58 +0900"
+    },
+    {
+      "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+      "link": "https://www.yna.co.kr/view/AKR20261217175400002",
+      "pubDate": "Thu, 17 Dec 2026 18:07:20 +0900"
+    },
+    {
+      "title": "한화에어로, 공정거래 자율준수 우수 등급 연속 획득",
+      "link": "https://www.yna.co.kr/view/AKR20261217173400003",
+      "pubDate": "Thu, 17 Dec 2026 18:03:44 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261217165300011",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0900"
+    },
+    {
+      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+      "link": "https://www.yna.co.kr/view/AKR20261217174400008",
+      "pubDate": "Thu, 17 Dec 2026 17:56:28 +0900"
+    },
     {
       "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
       "link": "https://www.yna.co.kr/view/AKR20261217172100002",
@@ -117,41 +152,6 @@
       "title": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
       "link": "https://www.yna.co.kr/view/AKR20261217155900002",
       "pubDate": "Thu, 17 Dec 2026 16:32:41 +0900"
-    },
-    {
-      "title": "한은 강원본부 \"지난해 강원기업 성장성·수익성 둔화 지속\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217153100062",
-      "pubDate": "Thu, 17 Dec 2026 16:28:47 +0900"
-    },
-    {
-      "title": "[충북소식] 개발공사, 2년 연속 '공정채용 우수기관 인증'",
-      "link": "https://www.yna.co.kr/view/AKR20261217152700064",
-      "pubDate": "Thu, 17 Dec 2026 16:24:31 +0900"
-    },
-    {
-      "title": "[경제스냅] 관세청장, K뷰티 수출 현장 방문…\"현지 통관 애로 해소\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217153900002",
-      "pubDate": "Thu, 17 Dec 2026 16:23:18 +0900"
-    },
-    {
-      "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
-      "link": "https://www.yna.co.kr/view/AKR20261217153300002",
-      "pubDate": "Thu, 17 Dec 2026 16:22:58 +0900"
-    },
-    {
-      "title": "李대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217152300001",
-      "pubDate": "Thu, 17 Dec 2026 16:18:53 +0900"
-    },
-    {
-      "title": "NC \"키프로스 계열사 주식 1천683억원에 추가취득…지분율 100%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217151100008",
-      "pubDate": "Thu, 17 Dec 2026 16:11:08 +0900"
-    },
-    {
-      "title": "삼성증권 \"최근 국고채 강세 2022년 말과 유사…금리 반등 경계\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217143200008",
-      "pubDate": "Thu, 17 Dec 2026 16:10:48 +0900"
     }
   ]
 }
