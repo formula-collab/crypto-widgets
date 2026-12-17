@@ -1,8 +1,73 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797537939,
+  "updated_at_unix": 1797550949,
   "items": [
+    {
+      "title": "대신증권 \"국제유가, 비축유 방출 종료 등에 내년 반등 가능성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218029100008",
+      "pubDate": "Fri, 18 Dec 2026 08:33:03 +0900"
+    },
+    {
+      "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218027300008",
+      "pubDate": "Fri, 18 Dec 2026 08:18:43 +0900"
+    },
+    {
+      "title": "서초구, 양재ICT지구 기업 재산세 3년간 50% 감면",
+      "link": "https://www.yna.co.kr/view/AKR20261218024800004",
+      "pubDate": "Fri, 18 Dec 2026 08:06:57 +0900"
+    },
+    {
+      "title": "동두천시 범시민 대책위원회 '지역발전 포럼' 열어",
+      "link": "https://www.yna.co.kr/view/AKR20261218023300060",
+      "pubDate": "Fri, 18 Dec 2026 08:00:12 +0900"
+    },
+    {
+      "title": "경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회",
+      "link": "https://www.yna.co.kr/view/AKR20261217143800003",
+      "pubDate": "Fri, 18 Dec 2026 07:30:01 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261218017800011",
+      "pubDate": "Fri, 18 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "title": "영종 바이오특화단지 조성 본격화…산업부 경제자유구역위 심의",
+      "link": "https://www.yna.co.kr/view/AKR20261217083200065",
+      "pubDate": "Fri, 18 Dec 2026 07:17:00 +0900"
+    },
+    {
+      "title": "\"제발 사라지지 마\"…'아마스빈 되살리기 운동'에 매출 두배",
+      "link": "https://www.yna.co.kr/view/AKR20261217178800030",
+      "pubDate": "Fri, 18 Dec 2026 06:01:00 +0900"
+    },
+    {
+      "title": "작년 부동산서비스업 매출 212조원…사업체·종사자 모두 줄어",
+      "link": "https://www.yna.co.kr/view/AKR20261217155200003",
+      "pubDate": "Fri, 18 Dec 2026 06:00:12 +0900"
+    },
+    {
+      "title": "가덕신공항 관계기관 협력체계 개편…내년 본공사 착공 준비",
+      "link": "https://www.yna.co.kr/view/AKR20261217121200003",
+      "pubDate": "Fri, 18 Dec 2026 06:00:08 +0900"
+    },
+    {
+      "title": "서울 중장년의 지역 상생 창업…제품·서비스 47건 개발",
+      "link": "https://www.yna.co.kr/view/AKR20261217169000004",
+      "pubDate": "Fri, 18 Dec 2026 06:00:07 +0900"
+    },
+    {
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+      "link": "https://www.yna.co.kr/view/AKR20261217176200002",
+      "pubDate": "Fri, 18 Dec 2026 06:00:03 +0900"
+    },
+    {
+      "title": "여기어때서 엘포인트 사용·적립 가능해져…롯데멤버스와 제휴",
+      "link": "https://www.yna.co.kr/view/AKR20261217161500030",
+      "pubDate": "Fri, 18 Dec 2026 06:00:01 +0900"
+    },
     {
       "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
       "link": "https://www.yna.co.kr/view/AKR20261217186300017",
@@ -87,71 +152,6 @@
       "title": "청주도시공사 개발 '소각시설 폐열 회수 시스템' 특허 취득",
       "link": "https://www.yna.co.kr/view/AKR20261217162900064",
       "pubDate": "Thu, 17 Dec 2026 17:02:46 +0900"
-    },
-    {
-      "title": "[바이오스냅] 셀트리온, 안과질환 치료제 '아이덴젤트' 브라질 출시",
-      "link": "https://www.yna.co.kr/view/AKR20261217156700017",
-      "pubDate": "Thu, 17 Dec 2026 17:02:20 +0900"
-    },
-    {
-      "title": "기업공시 개선부터 보이스피싱 대응까지…금융위 8명 포상",
-      "link": "https://www.yna.co.kr/view/AKR20261217087300002",
-      "pubDate": "Thu, 17 Dec 2026 17:00:07 +0900"
-    },
-    {
-      "title": "대전시, 주민세 자치구에 환원…\"생활밀접 사업 추진\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217138500063",
-      "pubDate": "Thu, 17 Dec 2026 17:00:02 +0900"
-    },
-    {
-      "title": "이소영 중기장관 \"농업 혁신기업도 중진공 정책자금 이용해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217067400030",
-      "pubDate": "Thu, 17 Dec 2026 17:00:01 +0900"
-    },
-    {
-      "title": "농식품부, 'K-푸드+ 수출탑' 시상식…대상에 삼양식품 등 7곳",
-      "link": "https://www.yna.co.kr/view/AKR20261217146500030",
-      "pubDate": "Thu, 17 Dec 2026 17:00:01 +0900"
-    },
-    {
-      "title": "효성티앤씨 \"중국 계열사에 608억원 출자\"",
-      "link": "https://www.yna.co.kr/view/AKR20261217161400008",
-      "pubDate": "Thu, 17 Dec 2026 16:50:44 +0900"
-    },
-    {
-      "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261217159251008",
-      "pubDate": "Thu, 17 Dec 2026 16:48:08 +0900"
-    },
-    {
-      "title": "평택시, 8개 기업과 5천700억대 브레인시티 일반산단 투자 협약",
-      "link": "https://www.yna.co.kr/view/AKR20261217157800061",
-      "pubDate": "Thu, 17 Dec 2026 16:48:05 +0900"
-    },
-    {
-      "title": "울산 11월 수출, 작년보다 45.6% 증가…석유제품·선박 호조",
-      "link": "https://www.yna.co.kr/view/AKR20261217158900057",
-      "pubDate": "Thu, 17 Dec 2026 16:47:54 +0900"
-    },
-    {
-      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
-      "link": "https://www.yna.co.kr/view/AKR20261217158400003",
-      "pubDate": "Thu, 17 Dec 2026 16:42:21 +0900"
-    },
-    {
-      "title": "지방 중소기업 사업재편에 4천억원 펀드 조성",
-      "link": "https://www.yna.co.kr/view/AKR20261217156900002",
-      "pubDate": "Thu, 17 Dec 2026 16:41:56 +0900"
-    },
-    {
-      "title": "국고채 금리 일제히 상승…3년물 연 3.510%",
-      "link": "https://www.yna.co.kr/view/AKR20261217159200008",
-      "pubDate": "Thu, 17 Dec 2026 16:41:12 +0900"
-    },
-    {
-      "title": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
-      "link": "https://www.yna.co.kr/view/AKR20261217155900002",
-      "pubDate": "Thu, 17 Dec 2026 16:32:41 +0900"
     }
   ]
 }
