@@ -1,8 +1,53 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797585155,
+  "updated_at_unix": 1797609135,
   "items": [
+    {
+      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218176200002",
+      "pubDate": "Fri, 18 Dec 2026 22:10:25 +0900"
+    },
+    {
+      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
+      "link": "https://www.yna.co.kr/view/AKR20261218173400051",
+      "pubDate": "Fri, 18 Dec 2026 20:25:53 +0900"
+    },
+    {
+      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218171000008",
+      "pubDate": "Fri, 18 Dec 2026 19:54:28 +0900"
+    },
+    {
+      "title": "[인사] 우리금융그룹",
+      "link": "https://www.yna.co.kr/view/AKR20261218169800002",
+      "pubDate": "Fri, 18 Dec 2026 19:45:46 +0900"
+    },
+    {
+      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218164200008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:28 +0900"
+    },
+    {
+      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218164800008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:18 +0900"
+    },
+    {
+      "title": "DI동일, 100억원 제3자배정 유상증자",
+      "link": "https://www.yna.co.kr/view/AKR20261218162800008",
+      "pubDate": "Fri, 18 Dec 2026 19:38:08 +0900"
+    },
+    {
+      "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261218150751063",
+      "pubDate": "Fri, 18 Dec 2026 18:32:42 +0900"
+    },
+    {
+      "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
+      "link": "https://www.yna.co.kr/view/AKR20261218162200004",
+      "pubDate": "Fri, 18 Dec 2026 18:21:08 +0900"
+    },
     {
       "title": "아이텍, 900억원 주주배정 유상증자 결정",
       "link": "https://www.yna.co.kr/view/AKR20261218158300008",
@@ -107,51 +152,6 @@
       "title": "한은 직원 절반 이상 거리로 나왔다…29년 만의 장외집회",
       "link": "https://www.yna.co.kr/view/AKR20261218138600002",
       "pubDate": "Fri, 18 Dec 2026 16:42:09 +0900"
-    },
-    {
-      "title": "동진쎄미켐 \"종속회사 혜주동진쎄미켐전자재료에 766억원 출자\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218142700008",
-      "pubDate": "Fri, 18 Dec 2026 16:40:57 +0900"
-    },
-    {
-      "title": "국고채 금리 일제히 상승…3년물 연 3.543%",
-      "link": "https://www.yna.co.kr/view/AKR20261218142500008",
-      "pubDate": "Fri, 18 Dec 2026 16:40:34 +0900"
-    },
-    {
-      "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
-      "link": "https://www.yna.co.kr/view/AKR20261218141500065",
-      "pubDate": "Fri, 18 Dec 2026 16:39:29 +0900"
-    },
-    {
-      "title": "'농슬라' 대동의 위기…환율 하락·차입금 상환 부담에 '휘청'",
-      "link": "https://www.yna.co.kr/view/AKR20261218131200030",
-      "pubDate": "Fri, 18 Dec 2026 16:39:16 +0900"
-    },
-    {
-      "title": "한은 대구경북본부에도 '졸속 이전 반대' 현수막·근조화환",
-      "link": "https://www.yna.co.kr/view/AKR20261218138700053",
-      "pubDate": "Fri, 18 Dec 2026 16:32:07 +0900"
-    },
-    {
-      "title": "與 \"한은, 과거엔 '수도권 집중' 경고…지방이전 맨 앞에 서야\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218038851001",
-      "pubDate": "Fri, 18 Dec 2026 16:21:07 +0900"
-    },
-    {
-      "title": "고양시, 백송마을 특별정비구역 지정 고시",
-      "link": "https://www.yna.co.kr/view/AKR20261218133600060",
-      "pubDate": "Fri, 18 Dec 2026 16:12:38 +0900"
-    },
-    {
-      "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218124951008",
-      "pubDate": "Fri, 18 Dec 2026 16:09:40 +0900"
-    },
-    {
-      "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
-      "link": "https://www.yna.co.kr/view/AKR20261218132100002",
-      "pubDate": "Fri, 18 Dec 2026 16:06:54 +0900"
     }
   ]
 }
