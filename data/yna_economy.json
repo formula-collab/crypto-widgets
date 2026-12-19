@@ -1,8 +1,33 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797648969,
+  "updated_at_unix": 1797670048,
   "items": [
+    {
+      "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
+      "link": "https://www.yna.co.kr/view/AKR20261219054600002",
+      "pubDate": "Sat, 19 Dec 2026 17:39:36 +0900"
+    },
+    {
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219050600002",
+      "pubDate": "Sat, 19 Dec 2026 16:28:44 +0900"
+    },
+    {
+      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261219049900053",
+      "pubDate": "Sat, 19 Dec 2026 16:18:11 +0900"
+    },
+    {
+      "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219044600002",
+      "pubDate": "Sat, 19 Dec 2026 14:45:30 +0900"
+    },
+    {
+      "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
+      "link": "https://www.yna.co.kr/view/AKR20261218173800002",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900"
+    },
     {
       "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
       "link": "https://www.yna.co.kr/view/AKR20261219031400002",
@@ -69,7 +94,7 @@
       "pubDate": "Sat, 19 Dec 2026 07:13:52 +0900"
     },
     {
-      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+      "title": "[인터뷰] \"반도체 초호황 '28년'까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
       "link": "https://www.yna.co.kr/view/AKR20261218085900008",
       "pubDate": "Sat, 19 Dec 2026 07:00:07 +0900"
     },
@@ -127,31 +152,6 @@
       "title": "[인사] 우리금융그룹",
       "link": "https://www.yna.co.kr/view/AKR20261218169800002",
       "pubDate": "Fri, 18 Dec 2026 19:45:46 +0900"
-    },
-    {
-      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218164200008",
-      "pubDate": "Fri, 18 Dec 2026 19:38:28 +0900"
-    },
-    {
-      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218164800008",
-      "pubDate": "Fri, 18 Dec 2026 19:38:18 +0900"
-    },
-    {
-      "title": "DI동일, 100억원 제3자배정 유상증자",
-      "link": "https://www.yna.co.kr/view/AKR20261218162800008",
-      "pubDate": "Fri, 18 Dec 2026 19:38:08 +0900"
-    },
-    {
-      "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218150751063",
-      "pubDate": "Fri, 18 Dec 2026 18:32:42 +0900"
-    },
-    {
-      "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
-      "link": "https://www.yna.co.kr/view/AKR20261218162200004",
-      "pubDate": "Fri, 18 Dec 2026 18:21:08 +0900"
     }
   ]
 }
