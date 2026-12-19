@@ -1,8 +1,93 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797706609,
+  "updated_at_unix": 1797716903,
   "items": [
+    {
+      "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+      "link": "https://www.yna.co.kr/view/AKR20261219057400008",
+      "pubDate": "Sun, 20 Dec 2026 06:40:00 +0900"
+    },
+    {
+      "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+      "link": "https://www.yna.co.kr/view/AKR20261219049000008",
+      "pubDate": "Sun, 20 Dec 2026 06:35:01 +0900"
+    },
+    {
+      "title": "[반려동물] \"밥도 커피도 함께\"…펫 동반 음식점 9개월 만에 10배 급증",
+      "link": "https://www.yna.co.kr/view/AKR20261219048500030",
+      "pubDate": "Sun, 20 Dec 2026 06:35:00 +0900"
+    },
+    {
+      "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+      "link": "https://www.yna.co.kr/view/AKR20261219058200002",
+      "pubDate": "Sun, 20 Dec 2026 06:33:02 +0900"
+    },
+    {
+      "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
+      "link": "https://www.yna.co.kr/view/AKR20261219034500002",
+      "pubDate": "Sun, 20 Dec 2026 06:33:02 +0900"
+    },
+    {
+      "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
+      "link": "https://www.yna.co.kr/view/AKR20261219031800008",
+      "pubDate": "Sun, 20 Dec 2026 06:30:01 +0900"
+    },
+    {
+      "title": "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
+      "link": "https://www.yna.co.kr/view/AKR20261219045000008",
+      "pubDate": "Sun, 20 Dec 2026 06:25:00 +0900"
+    },
+    {
+      "title": "AI 불확실성에 지수·대형주는 내렸는데…'순환매'에 웃은 중소형주",
+      "link": "https://www.yna.co.kr/view/AKR20261219000600008",
+      "pubDate": "Sun, 20 Dec 2026 06:15:01 +0900"
+    },
+    {
+      "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회",
+      "link": "https://www.yna.co.kr/view/AKR20261219026300003",
+      "pubDate": "Sun, 20 Dec 2026 06:11:01 +0900"
+    },
+    {
+      "title": "외국인 언제 돌아올까…\"내년에도 수급 측면 최대 변수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219030200008",
+      "pubDate": "Sun, 20 Dec 2026 06:10:01 +0900"
+    },
+    {
+      "title": "토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까",
+      "link": "https://www.yna.co.kr/view/AKR20261219059500003",
+      "pubDate": "Sun, 20 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+      "link": "https://www.yna.co.kr/view/AKR20261219000700008",
+      "pubDate": "Sun, 20 Dec 2026 06:00:02 +0900"
+    },
+    {
+      "title": "62세 은퇴하면 10명 중 6명 노후자금 부족…연금 강화 필요",
+      "link": "https://www.yna.co.kr/view/AKR20261219054500002",
+      "pubDate": "Sun, 20 Dec 2026 05:43:17 +0900"
+    },
+    {
+      "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+      "link": "https://www.yna.co.kr/view/AKR20261219052600002",
+      "pubDate": "Sun, 20 Dec 2026 05:43:13 +0900"
+    },
+    {
+      "title": "정년연장에 밀린 청년 의무고용률 상향…정부도 진퇴양난",
+      "link": "https://www.yna.co.kr/view/AKR20261218139900530",
+      "pubDate": "Sun, 20 Dec 2026 05:43:13 +0900"
+    },
+    {
+      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261219053600002",
+      "pubDate": "Sun, 20 Dec 2026 05:43:11 +0900"
+    },
+    {
+      "title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
+      "link": "https://www.yna.co.kr/view/AKR20261219043600002",
+      "pubDate": "Sun, 20 Dec 2026 05:43:10 +0900"
+    },
     {
       "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
       "link": "https://www.yna.co.kr/view/AKR20261219054600002",
@@ -67,91 +152,6 @@
       "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
       "link": "https://www.yna.co.kr/view/AKR20261218173600002",
       "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
-    },
-    {
-      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
-      "link": "https://www.yna.co.kr/view/AKR20261218074300052",
-      "pubDate": "Sat, 19 Dec 2026 07:55:00 +0900"
-    },
-    {
-      "title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
-      "link": "https://www.yna.co.kr/view/AKR20261218123100051",
-      "pubDate": "Sat, 19 Dec 2026 07:44:57 +0900"
-    },
-    {
-      "title": "부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발",
-      "link": "https://www.yna.co.kr/view/AKR20261218080100051",
-      "pubDate": "Sat, 19 Dec 2026 07:30:01 +0900"
-    },
-    {
-      "title": "\"중국 바이오의약품 시장, 2029년까지 연평균 16.1% 급성장\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218158700017",
-      "pubDate": "Sat, 19 Dec 2026 07:30:00 +0900"
-    },
-    {
-      "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승",
-      "link": "https://www.yna.co.kr/view/AKR20261219014800009",
-      "pubDate": "Sat, 19 Dec 2026 07:13:52 +0900"
-    },
-    {
-      "title": "[인터뷰] \"반도체 초호황 '28년'까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
-      "link": "https://www.yna.co.kr/view/AKR20261218085900008",
-      "pubDate": "Sat, 19 Dec 2026 07:00:07 +0900"
-    },
-    {
-      "title": "[금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'",
-      "link": "https://www.yna.co.kr/view/AKR20261218142800030",
-      "pubDate": "Sat, 19 Dec 2026 07:00:03 +0900"
-    },
-    {
-      "title": "[신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크'",
-      "link": "https://www.yna.co.kr/view/AKR20261218087000030",
-      "pubDate": "Sat, 19 Dec 2026 07:00:01 +0900"
-    },
-    {
-      "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
-      "link": "https://www.yna.co.kr/view/AKR20261218156400030",
-      "pubDate": "Sat, 19 Dec 2026 06:31:02 +0900"
-    },
-    {
-      "title": "한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판",
-      "link": "https://www.yna.co.kr/view/AKR20261218123000030",
-      "pubDate": "Sat, 19 Dec 2026 06:30:01 +0900"
-    },
-    {
-      "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
-      "link": "https://www.yna.co.kr/view/AKR20261218152500003",
-      "pubDate": "Sat, 19 Dec 2026 06:01:00 +0900"
-    },
-    {
-      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-      "link": "https://www.yna.co.kr/view/AKR20261218153700003",
-      "pubDate": "Sat, 19 Dec 2026 06:00:00 +0900"
-    },
-    {
-      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219005200001",
-      "pubDate": "Sat, 19 Dec 2026 05:47:32 +0900"
-    },
-    {
-      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218176200002",
-      "pubDate": "Fri, 18 Dec 2026 22:10:25 +0900"
-    },
-    {
-      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
-      "link": "https://www.yna.co.kr/view/AKR20261218173400051",
-      "pubDate": "Fri, 18 Dec 2026 20:25:53 +0900"
-    },
-    {
-      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218171000008",
-      "pubDate": "Fri, 18 Dec 2026 19:54:28 +0900"
-    },
-    {
-      "title": "[인사] 우리금융그룹",
-      "link": "https://www.yna.co.kr/view/AKR20261218169800002",
-      "pubDate": "Fri, 18 Dec 2026 19:45:46 +0900"
     }
   ]
 }
