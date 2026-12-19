@@ -1,8 +1,48 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797637560,
+  "updated_at_unix": 1797648969,
   "items": [
+    {
+      "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
+      "link": "https://www.yna.co.kr/view/AKR20261219031400002",
+      "pubDate": "Sat, 19 Dec 2026 10:50:54 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261219029800011",
+      "pubDate": "Sat, 19 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "link": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "pubDate": "Sat, 19 Dec 2026 10:23:50 +0900"
+    },
+    {
+      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+      "link": "https://www.yna.co.kr/view/AKR20261218177800002",
+      "pubDate": "Sat, 19 Dec 2026 09:31:55 +0900"
+    },
+    {
+      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
+      "link": "https://www.yna.co.kr/view/AKR20261218028300051",
+      "pubDate": "Sat, 19 Dec 2026 09:00:07 +0900"
+    },
+    {
+      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218114600004",
+      "pubDate": "Sat, 19 Dec 2026 09:00:05 +0900"
+    },
+    {
+      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218171800002",
+      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
+    },
+    {
+      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218173600002",
+      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
+    },
     {
       "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
       "link": "https://www.yna.co.kr/view/AKR20261218074300052",
@@ -112,46 +152,6 @@
       "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
       "link": "https://www.yna.co.kr/view/AKR20261218162200004",
       "pubDate": "Fri, 18 Dec 2026 18:21:08 +0900"
-    },
-    {
-      "title": "아이텍, 900억원 주주배정 유상증자 결정",
-      "link": "https://www.yna.co.kr/view/AKR20261218158300008",
-      "pubDate": "Fri, 18 Dec 2026 18:05:42 +0900"
-    },
-    {
-      "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261218159400002",
-      "pubDate": "Fri, 18 Dec 2026 18:02:41 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261218152300011",
-      "pubDate": "Fri, 18 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "title": "분단으로 끊긴 금강산 순례길 복원…강원 고성군·민추본 맞손",
-      "link": "https://www.yna.co.kr/view/AKR20261218158500062",
-      "pubDate": "Fri, 18 Dec 2026 17:54:56 +0900"
-    },
-    {
-      "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
-      "link": "https://www.yna.co.kr/view/AKR20261218156100003",
-      "pubDate": "Fri, 18 Dec 2026 17:38:52 +0900"
-    },
-    {
-      "title": "美 UC버클리 동아시아도서관, 한국 특별자료에 '김구 문고' 명명",
-      "link": "https://www.yna.co.kr/view/AKR20261218152700030",
-      "pubDate": "Fri, 18 Dec 2026 17:38:43 +0900"
-    },
-    {
-      "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261218130251002",
-      "pubDate": "Fri, 18 Dec 2026 17:35:53 +0900"
-    },
-    {
-      "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218150700063",
-      "pubDate": "Fri, 18 Dec 2026 17:28:03 +0900"
     }
   ]
 }
