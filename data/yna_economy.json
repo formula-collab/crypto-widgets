@@ -1,8 +1,43 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797744280,
+  "updated_at_unix": 1797764279,
   "items": [
+    {
+      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261220020051001",
+      "pubDate": "Sun, 20 Dec 2026 19:25:48 +0900"
+    },
+    {
+      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
+      "link": "https://www.yna.co.kr/view/AKR20261220048300002",
+      "pubDate": "Sun, 20 Dec 2026 18:53:33 +0900"
+    },
+    {
+      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220045900063",
+      "pubDate": "Sun, 20 Dec 2026 17:54:52 +0900"
+    },
+    {
+      "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220043200001",
+      "pubDate": "Sun, 20 Dec 2026 17:26:28 +0900"
+    },
+    {
+      "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220042600001",
+      "pubDate": "Sun, 20 Dec 2026 17:19:04 +0900"
+    },
+    {
+      "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261220042700003",
+      "pubDate": "Sun, 20 Dec 2026 17:04:13 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20261220033100011",
+      "pubDate": "Sun, 20 Dec 2026 15:00:00 +0900"
+    },
     {
       "title": "화천군, 장병 지역화폐 혜택 확대…월 최대 30만원 적립",
       "link": "https://www.yna.co.kr/view/AKR20261220032100062",
@@ -117,41 +152,6 @@
       "title": "육상폐기물 해양배출 감축 10년…해저 오염물질 큰 폭 감소",
       "link": "https://www.yna.co.kr/view/AKR20261218141200051",
       "pubDate": "Sun, 20 Dec 2026 11:00:04 +0900"
-    },
-    {
-      "title": "작년 농산물 소비자 가격 1천원 중 유통비가 478원 차지",
-      "link": "https://www.yna.co.kr/view/AKR20261219028900030",
-      "pubDate": "Sun, 20 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "title": "동물병원 진료비 표준영수증 도입 추진…펫보험 청구 간소화",
-      "link": "https://www.yna.co.kr/view/AKR20261219040300030",
-      "pubDate": "Sun, 20 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "title": "인천 제물포역 도심복합사업 착공…3천497가구 공급",
-      "link": "https://www.yna.co.kr/view/AKR20261220007900003",
-      "pubDate": "Sun, 20 Dec 2026 11:00:02 +0900"
-    },
-    {
-      "title": "올해 최우수 관리 공동주택에 전남광주 용산모아엘가에듀파크",
-      "link": "https://www.yna.co.kr/view/AKR20261220018800003",
-      "pubDate": "Sun, 20 Dec 2026 11:00:01 +0900"
-    },
-    {
-      "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220020000001",
-      "pubDate": "Sun, 20 Dec 2026 10:36:44 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261220017300011",
-      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0900"
-    },
-    {
-      "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 약 1조원",
-      "link": "https://www.yna.co.kr/view/AKR20261220019800003",
-      "pubDate": "Sun, 20 Dec 2026 10:25:47 +0900"
     }
   ]
 }
