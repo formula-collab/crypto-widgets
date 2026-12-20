@@ -1,8 +1,13 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797764279,
+  "updated_at_unix": 1797782157,
   "items": [
+    {
+      "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
+      "link": "https://www.yna.co.kr/view/AKR20261220053000002",
+      "pubDate": "Sun, 20 Dec 2026 20:15:54 +0900"
+    },
     {
       "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261220020051001",
@@ -147,11 +152,6 @@
       "title": "'해양수도권 육성' 1천억원 펀드 출범…해운업·부산 기업 지원",
       "link": "https://www.yna.co.kr/view/AKR20261218121100051",
       "pubDate": "Sun, 20 Dec 2026 11:00:06 +0900"
-    },
-    {
-      "title": "육상폐기물 해양배출 감축 10년…해저 오염물질 큰 폭 감소",
-      "link": "https://www.yna.co.kr/view/AKR20261218141200051",
-      "pubDate": "Sun, 20 Dec 2026 11:00:04 +0900"
     }
   ]
 }
