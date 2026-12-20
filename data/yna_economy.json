@@ -1,8 +1,83 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797716903,
+  "updated_at_unix": 1797725632,
   "items": [
+    {
+      "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
+      "link": "https://www.yna.co.kr/view/AKR20261217001400002",
+      "pubDate": "Sun, 20 Dec 2026 09:00:12 +0900"
+    },
+    {
+      "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
+      "link": "https://www.yna.co.kr/view/AKR20261217001100002",
+      "pubDate": "Sun, 20 Dec 2026 09:00:11 +0900"
+    },
+    {
+      "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
+      "link": "https://www.yna.co.kr/view/AKR20261217000500002",
+      "pubDate": "Sun, 20 Dec 2026 09:00:11 +0900"
+    },
+    {
+      "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+      "link": "https://www.yna.co.kr/view/AKR20261218174000002",
+      "pubDate": "Sun, 20 Dec 2026 09:00:04 +0900"
+    },
+    {
+      "title": "\"세제개편 반영시 5년간 종부세수 5.2조원↑\"…국회예정처 추계",
+      "link": "https://www.yna.co.kr/view/AKR20261220004400003",
+      "pubDate": "Sun, 20 Dec 2026 08:43:09 +0900"
+    },
+    {
+      "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
+      "link": "https://www.yna.co.kr/view/AKR20261219058600546",
+      "pubDate": "Sun, 20 Dec 2026 08:08:01 +0900"
+    },
+    {
+      "title": "올해도 헛바퀴 거제경찰서 이전…현 청사는 누수·사무공간 부족",
+      "link": "https://www.yna.co.kr/view/AKR20261218129200052",
+      "pubDate": "Sun, 20 Dec 2026 08:03:00 +0900"
+    },
+    {
+      "title": "롯데하이마트, 공정위 '공정 거래 자율 준수' A등급 획득",
+      "link": "https://www.yna.co.kr/view/AKR20261218151700030",
+      "pubDate": "Sun, 20 Dec 2026 08:00:01 +0900"
+    },
+    {
+      "title": "국내 신용평가사, LG전자 신용등급 전망 잇따라 상향",
+      "link": "https://www.yna.co.kr/view/AKR20261218136000003",
+      "pubDate": "Sun, 20 Dec 2026 07:30:02 +0900"
+    },
+    {
+      "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218145500003",
+      "pubDate": "Sun, 20 Dec 2026 07:15:01 +0900"
+    },
+    {
+      "title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261219036100002",
+      "pubDate": "Sun, 20 Dec 2026 07:13:01 +0900"
+    },
+    {
+      "title": "맥쿼리 \"韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218163200008",
+      "pubDate": "Sun, 20 Dec 2026 07:01:07 +0900"
+    },
+    {
+      "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261219054300002",
+      "pubDate": "Sun, 20 Dec 2026 06:55:00 +0900"
+    },
+    {
+      "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218164900003",
+      "pubDate": "Sun, 20 Dec 2026 06:45:01 +0900"
+    },
+    {
+      "title": "농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여",
+      "link": "https://www.yna.co.kr/view/AKR20261219051600002",
+      "pubDate": "Sun, 20 Dec 2026 06:45:00 +0900"
+    },
     {
       "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
       "link": "https://www.yna.co.kr/view/AKR20261219057400008",
@@ -77,81 +152,6 @@
       "title": "정년연장에 밀린 청년 의무고용률 상향…정부도 진퇴양난",
       "link": "https://www.yna.co.kr/view/AKR20261218139900530",
       "pubDate": "Sun, 20 Dec 2026 05:43:13 +0900"
-    },
-    {
-      "title": "고령층 일자리 늘리면 청년은?…정년연장의 딜레마",
-      "link": "https://www.yna.co.kr/view/AKR20261219053600002",
-      "pubDate": "Sun, 20 Dec 2026 05:43:11 +0900"
-    },
-    {
-      "title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
-      "link": "https://www.yna.co.kr/view/AKR20261219043600002",
-      "pubDate": "Sun, 20 Dec 2026 05:43:10 +0900"
-    },
-    {
-      "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
-      "link": "https://www.yna.co.kr/view/AKR20261219054600002",
-      "pubDate": "Sat, 19 Dec 2026 17:39:36 +0900"
-    },
-    {
-      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219050600002",
-      "pubDate": "Sat, 19 Dec 2026 16:28:44 +0900"
-    },
-    {
-      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261219049900053",
-      "pubDate": "Sat, 19 Dec 2026 16:18:11 +0900"
-    },
-    {
-      "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219044600002",
-      "pubDate": "Sat, 19 Dec 2026 14:45:30 +0900"
-    },
-    {
-      "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
-      "link": "https://www.yna.co.kr/view/AKR20261218173800002",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900"
-    },
-    {
-      "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
-      "link": "https://www.yna.co.kr/view/AKR20261219031400002",
-      "pubDate": "Sat, 19 Dec 2026 10:50:54 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261219029800011",
-      "pubDate": "Sat, 19 Dec 2026 10:30:00 +0900"
-    },
-    {
-      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-      "link": "https://www.yna.co.kr/view/AKR20261219029700530",
-      "pubDate": "Sat, 19 Dec 2026 10:23:50 +0900"
-    },
-    {
-      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-      "link": "https://www.yna.co.kr/view/AKR20261218177800002",
-      "pubDate": "Sat, 19 Dec 2026 09:31:55 +0900"
-    },
-    {
-      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
-      "link": "https://www.yna.co.kr/view/AKR20261218028300051",
-      "pubDate": "Sat, 19 Dec 2026 09:00:07 +0900"
-    },
-    {
-      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218114600004",
-      "pubDate": "Sat, 19 Dec 2026 09:00:05 +0900"
-    },
-    {
-      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218171800002",
-      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
-    },
-    {
-      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
-      "link": "https://www.yna.co.kr/view/AKR20261218173600002",
-      "pubDate": "Sat, 19 Dec 2026 09:00:02 +0900"
     }
   ]
 }
