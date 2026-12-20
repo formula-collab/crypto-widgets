@@ -1,8 +1,98 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797795708,
+  "updated_at_unix": 1797807343,
   "items": [
+    {
+      "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261220036600003",
+      "pubDate": "Mon, 21 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261221008300011",
+      "pubDate": "Mon, 21 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
+      "link": "https://www.yna.co.kr/view/AKR20261221009800002",
+      "pubDate": "Mon, 21 Dec 2026 07:25:03 +0900"
+    },
+    {
+      "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
+      "link": "https://www.yna.co.kr/view/AKR20261218109600017",
+      "pubDate": "Mon, 21 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
+      "link": "https://www.yna.co.kr/view/AKR20261218126600004",
+      "pubDate": "Mon, 21 Dec 2026 07:00:05 +0900"
+    },
+    {
+      "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+      "link": "https://www.yna.co.kr/view/AKR20261220046900002",
+      "pubDate": "Mon, 21 Dec 2026 06:36:01 +0900"
+    },
+    {
+      "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
+      "link": "https://www.yna.co.kr/view/AKR20261220042000030",
+      "pubDate": "Mon, 21 Dec 2026 06:33:00 +0900"
+    },
+    {
+      "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
+      "link": "https://www.yna.co.kr/view/AKR20261220041800371",
+      "pubDate": "Mon, 21 Dec 2026 06:30:01 +0900"
+    },
+    {
+      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+      "link": "https://www.yna.co.kr/view/AKR20261219056900002",
+      "pubDate": "Mon, 21 Dec 2026 06:13:01 +0900"
+    },
+    {
+      "title": "'우수 대부업자' 중복담보 의혹…캐피탈업계도 실태 파악",
+      "link": "https://www.yna.co.kr/view/AKR20261220047400002",
+      "pubDate": "Mon, 21 Dec 2026 06:13:00 +0900"
+    },
+    {
+      "title": "5대 은행 정기예금 70%가 기업 돈…반도체 호황에 달라진 판도",
+      "link": "https://www.yna.co.kr/view/AKR20261220051300002",
+      "pubDate": "Mon, 21 Dec 2026 06:05:01 +0900"
+    },
+    {
+      "title": "공공부문 기간제근로자 절반은 60세 이상…단기계약·반복갱신도",
+      "link": "https://www.yna.co.kr/view/AKR20261220028000530",
+      "pubDate": "Mon, 21 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
+      "link": "https://www.yna.co.kr/view/AKR20261220035300003",
+      "pubDate": "Mon, 21 Dec 2026 06:01:00 +0900"
+    },
+    {
+      "title": "서울시, 미리내집 823세대 공급…마곡·방배 등 87개 단지",
+      "link": "https://www.yna.co.kr/view/AKR20261220036000004",
+      "pubDate": "Mon, 21 Dec 2026 06:00:04 +0900"
+    },
+    {
+      "title": "서울시, 건축안전 유공자 20명 표창…공사장·노후건물관리 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261220036400004",
+      "pubDate": "Mon, 21 Dec 2026 06:00:02 +0900"
+    },
+    {
+      "title": "옷·가전 안 산다…소매판매 28개월 만에 최대폭 감소",
+      "link": "https://www.yna.co.kr/view/AKR20261218177400002",
+      "pubDate": "Mon, 21 Dec 2026 05:51:00 +0900"
+    },
+    {
+      "title": "신한베트남 또 2억원대 횡령…본점은 두 달 넘게 몰랐다",
+      "link": "https://www.yna.co.kr/view/AKR20261219024100002",
+      "pubDate": "Mon, 21 Dec 2026 05:50:00 +0900"
+    },
+    {
+      "title": "정부, 한은 이익금으로 서민금융지원 검토…독립성 논란",
+      "link": "https://www.yna.co.kr/view/AKR20261220047700002",
+      "pubDate": "Mon, 21 Dec 2026 05:40:00 +0900"
+    },
     {
       "title": "정부, 초광역특구 추진 논의…주 52시간제 특례 등 쟁점",
       "link": "https://www.yna.co.kr/view/AKR20261220053000002",
@@ -62,96 +152,6 @@
       "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
       "link": "https://www.yna.co.kr/view/AKR20261218176400002",
       "pubDate": "Sun, 20 Dec 2026 12:00:11 +0900"
-    },
-    {
-      "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
-      "link": "https://www.yna.co.kr/view/AKR20261219037400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:06 +0900"
-    },
-    {
-      "title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
-      "link": "https://www.yna.co.kr/view/AKR20261219037600002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:05 +0900"
-    },
-    {
-      "title": "고인 자동납부 내역 한눈에…금융회사 한 곳서 조회",
-      "link": "https://www.yna.co.kr/view/AKR20261219040400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
-    },
-    {
-      "title": "한은 \"고물가 국면 진입 기로…긴축기조 유지해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261219051900002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:04 +0900"
-    },
-    {
-      "title": "금융위, 21일부터 4분기 혁신금융서비스 지정 신청 접수",
-      "link": "https://www.yna.co.kr/view/AKR20261219054400002",
-      "pubDate": "Sun, 20 Dec 2026 12:00:03 +0900"
-    },
-    {
-      "title": "디투ENG·우룡 대표, '자랑스러운 중소기업인'에 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261219030400030",
-      "pubDate": "Sun, 20 Dec 2026 12:00:02 +0900"
-    },
-    {
-      "title": "고금리에 얼어붙은 회사채 시장…기업 60% \"발행여건 어려워져\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220013400003",
-      "pubDate": "Sun, 20 Dec 2026 12:00:01 +0900"
-    },
-    {
-      "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261220019100003",
-      "pubDate": "Sun, 20 Dec 2026 12:00:01 +0900"
-    },
-    {
-      "title": "산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261220020800003",
-      "pubDate": "Sun, 20 Dec 2026 12:00:00 +0900"
-    },
-    {
-      "title": "장기전 대비하는 한은 …'대국민 여론전'으로 전환",
-      "link": "https://www.yna.co.kr/view/AKR20261220025400002",
-      "pubDate": "Sun, 20 Dec 2026 11:54:04 +0900"
-    },
-    {
-      "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261220019851003",
-      "pubDate": "Sun, 20 Dec 2026 11:28:13 +0900"
-    },
-    {
-      "title": "서울시, 신속통합기획 5년 노하우 매뉴얼로 정리…온라인 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261220013000004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:06 +0900"
-    },
-    {
-      "title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안",
-      "link": "https://www.yna.co.kr/view/AKR20261220016500004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:05 +0900"
-    },
-    {
-      "title": "용산전자상가에 400대 공영주차장 조성…설계안 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261220017200004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:05 +0900"
-    },
-    {
-      "title": "서울시, 프리랜서 권익보호지침 개정…계약·저작·정산법 담아",
-      "link": "https://www.yna.co.kr/view/AKR20261220018400004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:04 +0900"
-    },
-    {
-      "title": "장위13-1·2구역 5천971세대 탈바꿈…을지로엔 49층 복합공간",
-      "link": "https://www.yna.co.kr/view/AKR20261220020300004",
-      "pubDate": "Sun, 20 Dec 2026 11:15:00 +0900"
-    },
-    {
-      "title": "SK넥실리스, 유럽 동박 특허침해 소송 승소…핵심기술 권리인정",
-      "link": "https://www.yna.co.kr/view/AKR20261220022900003",
-      "pubDate": "Sun, 20 Dec 2026 11:11:06 +0900"
-    },
-    {
-      "title": "'해양수도권 육성' 1천억원 펀드 출범…해운업·부산 기업 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261218121100051",
-      "pubDate": "Sun, 20 Dec 2026 11:00:06 +0900"
     }
   ]
 }
