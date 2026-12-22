@@ -1,8 +1,13 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1797950482,
+  "updated_at_unix": 1797971815,
   "items": [
+    {
+      "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
+      "link": "https://www.yna.co.kr/view/AKR20261222163900002",
+      "pubDate": "Wed, 23 Dec 2026 05:15:25 +0900"
+    },
     {
       "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
       "link": "https://www.yna.co.kr/view/AKR20261222179000030",
@@ -147,11 +152,6 @@
       "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261222059251008",
       "pubDate": "Tue, 22 Dec 2026 16:01:40 +0900"
-    },
-    {
-      "title": "경총 \"낡은 규제 없애야\"…규제 개선 6건 공개",
-      "link": "https://www.yna.co.kr/view/AKR20261222094600003",
-      "pubDate": "Tue, 22 Dec 2026 16:00:03 +0900"
     }
   ]
 }
