@@ -1,8 +1,13 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798036120,
+  "updated_at_unix": 1798056243,
   "items": [
+    {
+      "title": "공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의",
+      "link": "https://www.yna.co.kr/view/AKR20261223186200002",
+      "pubDate": "Wed, 23 Dec 2026 23:43:57 +0900"
+    },
     {
       "title": "한은 직원 1천여명, 청와대 야간 행진…세종 이전 반대(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261223173351002",
@@ -147,11 +152,6 @@
       "title": "태영건설, 300억 유상증자…DB증권 등에 3자 배정",
       "link": "https://www.yna.co.kr/view/AKR20261223151800008",
       "pubDate": "Wed, 23 Dec 2026 17:03:15 +0900"
-    },
-    {
-      "title": "청주 옥산 한화포레나 분양가 상한 3.3㎡당 1천395만원",
-      "link": "https://www.yna.co.kr/view/AKR20261223147000064",
-      "pubDate": "Wed, 23 Dec 2026 17:03:07 +0900"
     }
   ]
 }
