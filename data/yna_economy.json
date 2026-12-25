@@ -1,8 +1,33 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798158324,
+  "updated_at_unix": 1798180602,
   "items": [
+    {
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "pubDate": "Fri, 25 Dec 2026 15:24:52 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20261225037900011",
+      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0900"
+    },
+    {
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+      "link": "https://www.yna.co.kr/view/AKR20261225038051002",
+      "pubDate": "Fri, 25 Dec 2026 14:54:05 +0900"
+    },
+    {
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+      "link": "https://www.yna.co.kr/view/AKR20261225038000002",
+      "pubDate": "Fri, 25 Dec 2026 14:43:20 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261225023200011",
+      "pubDate": "Fri, 25 Dec 2026 10:30:00 +0900"
+    },
     {
       "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
       "link": "https://www.yna.co.kr/view/AKR20261223125300051",
@@ -127,31 +152,6 @@
       "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
       "link": "https://www.yna.co.kr/view/AKR20261224150100002",
       "pubDate": "Thu, 24 Dec 2026 17:16:04 +0900"
-    },
-    {
-      "title": "[게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장",
-      "link": "https://www.yna.co.kr/view/AKR20261224136200003",
-      "pubDate": "Thu, 24 Dec 2026 17:13:37 +0900"
-    },
-    {
-      "title": "한은, 1월 최대 7.4조원 규모 통화안정증권 발행",
-      "link": "https://www.yna.co.kr/view/AKR20261224148600002",
-      "pubDate": "Thu, 24 Dec 2026 17:13:37 +0900"
-    },
-    {
-      "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224148900008",
-      "pubDate": "Thu, 24 Dec 2026 17:05:30 +0900"
-    },
-    {
-      "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224142451008",
-      "pubDate": "Thu, 24 Dec 2026 17:00:35 +0900"
-    },
-    {
-      "title": "[인사] 공정거래위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261224144800002",
-      "pubDate": "Thu, 24 Dec 2026 16:49:11 +0900"
     }
   ]
 }
