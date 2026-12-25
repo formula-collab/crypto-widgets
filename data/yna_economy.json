@@ -1,8 +1,68 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798228655,
+  "updated_at_unix": 1798241962,
   "items": [
+    {
+      "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+      "link": "https://www.yna.co.kr/view/AKR20261224115800052",
+      "pubDate": "Sat, 26 Dec 2026 08:13:00 +0900"
+    },
+    {
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "link": "https://www.yna.co.kr/view/AKR20261225041800003",
+      "pubDate": "Sat, 26 Dec 2026 08:05:00 +0900"
+    },
+    {
+      "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261224028200051",
+      "pubDate": "Sat, 26 Dec 2026 08:00:20 +0900"
+    },
+    {
+      "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
+      "link": "https://www.yna.co.kr/view/AKR20261224109200030",
+      "pubDate": "Sat, 26 Dec 2026 07:19:00 +0900"
+    },
+    {
+      "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+      "link": "https://www.yna.co.kr/view/AKR20261225032800008",
+      "pubDate": "Sat, 26 Dec 2026 07:10:00 +0900"
+    },
+    {
+      "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+      "link": "https://www.yna.co.kr/view/AKR20261224137000003",
+      "pubDate": "Sat, 26 Dec 2026 07:05:00 +0900"
+    },
+    {
+      "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+      "link": "https://www.yna.co.kr/view/AKR20261224171500003",
+      "pubDate": "Sat, 26 Dec 2026 07:01:01 +0900"
+    },
+    {
+      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+      "link": "https://www.yna.co.kr/view/AKR20261225017700008",
+      "pubDate": "Sat, 26 Dec 2026 07:00:05 +0900"
+    },
+    {
+      "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
+      "link": "https://www.yna.co.kr/view/AKR20261224078200030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:04 +0900"
+    },
+    {
+      "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
+      "link": "https://www.yna.co.kr/view/AKR20261224048700030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+      "link": "https://www.yna.co.kr/view/AKR20261225023400030",
+      "pubDate": "Sat, 26 Dec 2026 07:00:00 +0900"
+    },
+    {
+      "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224147700017",
+      "pubDate": "Sat, 26 Dec 2026 06:00:00 +0900"
+    },
     {
       "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
       "link": "https://www.yna.co.kr/view/AKR20261225047800001",
@@ -92,66 +152,6 @@
       "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
       "link": "https://www.yna.co.kr/view/AKR20261225006100072",
       "pubDate": "Fri, 25 Dec 2026 05:32:07 +0900"
-    },
-    {
-      "title": "[인사] 우리금융그룹",
-      "link": "https://www.yna.co.kr/view/AKR20261224172000002",
-      "pubDate": "Thu, 24 Dec 2026 21:03:03 +0900"
-    },
-    {
-      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224170600530",
-      "pubDate": "Thu, 24 Dec 2026 20:44:22 +0900"
-    },
-    {
-      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
-      "link": "https://www.yna.co.kr/view/AKR20261224170700002",
-      "pubDate": "Thu, 24 Dec 2026 20:15:55 +0900"
-    },
-    {
-      "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224142951002",
-      "pubDate": "Thu, 24 Dec 2026 19:40:35 +0900"
-    },
-    {
-      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20261224081152002",
-      "pubDate": "Thu, 24 Dec 2026 19:29:21 +0900"
-    },
-    {
-      "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224115251003",
-      "pubDate": "Thu, 24 Dec 2026 19:15:56 +0900"
-    },
-    {
-      "title": "[인사] KB국민카드·KB신용정보",
-      "link": "https://www.yna.co.kr/view/AKR20261224162100002",
-      "pubDate": "Thu, 24 Dec 2026 18:25:54 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261224150600011",
-      "pubDate": "Thu, 24 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
-      "link": "https://www.yna.co.kr/view/AKR20261224158600064",
-      "pubDate": "Thu, 24 Dec 2026 17:54:02 +0900"
-    },
-    {
-      "title": "[인사] KB금융지주·KB국민은행",
-      "link": "https://www.yna.co.kr/view/AKR20261224152100002",
-      "pubDate": "Thu, 24 Dec 2026 17:29:39 +0900"
-    },
-    {
-      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-      "link": "https://www.yna.co.kr/view/AKR20261224153100002",
-      "pubDate": "Thu, 24 Dec 2026 17:29:28 +0900"
-    },
-    {
-      "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
-      "link": "https://www.yna.co.kr/view/AKR20261224150300003",
-      "pubDate": "Thu, 24 Dec 2026 17:17:02 +0900"
     }
   ]
 }
