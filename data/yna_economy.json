@@ -1,8 +1,18 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798180602,
+  "updated_at_unix": 1798208549,
   "items": [
+    {
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "link": "https://www.yna.co.kr/view/AKR20261225047800001",
+      "pubDate": "Fri, 25 Dec 2026 17:01:33 +0900"
+    },
+    {
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261225043000002",
+      "pubDate": "Fri, 25 Dec 2026 15:44:45 +0900"
+    },
     {
       "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261225038052002",
@@ -142,16 +152,6 @@
       "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
       "link": "https://www.yna.co.kr/view/AKR20261224150300003",
       "pubDate": "Thu, 24 Dec 2026 17:17:02 +0900"
-    },
-    {
-      "title": "[인사] KB캐피탈",
-      "link": "https://www.yna.co.kr/view/AKR20261224151700002",
-      "pubDate": "Thu, 24 Dec 2026 17:16:13 +0900"
-    },
-    {
-      "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261224150100002",
-      "pubDate": "Thu, 24 Dec 2026 17:16:04 +0900"
     }
   ]
 }
