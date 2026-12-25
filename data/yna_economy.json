@@ -1,8 +1,63 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798142897,
+  "updated_at_unix": 1798158324,
   "items": [
+    {
+      "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+      "link": "https://www.yna.co.kr/view/AKR20261223125300051",
+      "pubDate": "Fri, 25 Dec 2026 09:00:04 +0900"
+    },
+    {
+      "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+      "link": "https://www.yna.co.kr/view/AKR20261224171300002",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0900"
+    },
+    {
+      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+      "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+      "pubDate": "Fri, 25 Dec 2026 08:59:42 +0900"
+    },
+    {
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+      "link": "https://www.yna.co.kr/view/AKR20261224157700002",
+      "pubDate": "Fri, 25 Dec 2026 08:05:45 +0900"
+    },
+    {
+      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261224174600002",
+      "pubDate": "Fri, 25 Dec 2026 08:00:01 +0900"
+    },
+    {
+      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+      "link": "https://www.yna.co.kr/view/AKR20261224158800008",
+      "pubDate": "Fri, 25 Dec 2026 07:05:00 +0900"
+    },
+    {
+      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+      "link": "https://www.yna.co.kr/view/AKR20261224132900030",
+      "pubDate": "Fri, 25 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+      "link": "https://www.yna.co.kr/view/AKR20261224149600030",
+      "pubDate": "Fri, 25 Dec 2026 06:20:00 +0900"
+    },
+    {
+      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+      "link": "https://www.yna.co.kr/view/AKR20261223142600055",
+      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+      "link": "https://www.yna.co.kr/view/AKR20261224133300003",
+      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
+    },
+    {
+      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+      "link": "https://www.yna.co.kr/view/AKR20261225006100072",
+      "pubDate": "Fri, 25 Dec 2026 05:32:07 +0900"
+    },
     {
       "title": "[인사] 우리금융그룹",
       "link": "https://www.yna.co.kr/view/AKR20261224172000002",
@@ -97,61 +152,6 @@
       "title": "[인사] 공정거래위원회",
       "link": "https://www.yna.co.kr/view/AKR20261224144800002",
       "pubDate": "Thu, 24 Dec 2026 16:49:11 +0900"
-    },
-    {
-      "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224144100008",
-      "pubDate": "Thu, 24 Dec 2026 16:45:43 +0900"
-    },
-    {
-      "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-      "link": "https://www.yna.co.kr/view/AKR20261224142900002",
-      "pubDate": "Thu, 24 Dec 2026 16:44:06 +0900"
-    },
-    {
-      "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
-      "link": "https://www.yna.co.kr/view/AKR20261224142400008",
-      "pubDate": "Thu, 24 Dec 2026 16:40:31 +0900"
-    },
-    {
-      "title": "티맵모빌리티, 골드만삭스 품으로…6천억원에 인수",
-      "link": "https://www.yna.co.kr/view/AKR20261224137400017",
-      "pubDate": "Thu, 24 Dec 2026 16:30:41 +0900"
-    },
-    {
-      "title": "금융 넘어 문화·창업 거점으로…iM뱅크 제2본점 10년",
-      "link": "https://www.yna.co.kr/view/AKR20261224137200053",
-      "pubDate": "Thu, 24 Dec 2026 16:28:23 +0900"
-    },
-    {
-      "title": "충북도, 중기부 '초기·도약 창업 패키지' 공모 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261224132500064",
-      "pubDate": "Thu, 24 Dec 2026 16:27:37 +0900"
-    },
-    {
-      "title": "농협중앙회 이전 반발 확산…퇴직 임직원·농업계 \"철회하라\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224126300030",
-      "pubDate": "Thu, 24 Dec 2026 16:22:17 +0900"
-    },
-    {
-      "title": "해수부, 저수온 예·경보 '주의' 단계 발령",
-      "link": "https://www.yna.co.kr/view/AKR20261224132100030",
-      "pubDate": "Thu, 24 Dec 2026 16:20:04 +0900"
-    },
-    {
-      "title": "[인사] 금융위원회",
-      "link": "https://www.yna.co.kr/view/AKR20261224134800002",
-      "pubDate": "Thu, 24 Dec 2026 16:17:55 +0900"
-    },
-    {
-      "title": "韓총리 \"AI 대전환시대엔 지식재산이 경쟁력…인재 양성에 속도\"",
-      "link": "https://www.yna.co.kr/view/AKR20261224134000001",
-      "pubDate": "Thu, 24 Dec 2026 16:17:26 +0900"
-    },
-    {
-      "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261224035951008",
-      "pubDate": "Thu, 24 Dec 2026 16:16:57 +0900"
     }
   ]
 }
