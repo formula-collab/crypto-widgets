@@ -1,8 +1,18 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798256446,
+  "updated_at_unix": 1798281714,
   "items": [
+    {
+      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+      "link": "https://www.yna.co.kr/view/AKR20261226044200002",
+      "pubDate": "Sat, 26 Dec 2026 17:46:30 +0900"
+    },
+    {
+      "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261226035700001",
+      "pubDate": "Sat, 26 Dec 2026 14:49:11 +0900"
+    },
     {
       "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
       "link": "https://www.yna.co.kr/view/AKR20261224156400030",
@@ -142,16 +152,6 @@
       "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
       "link": "https://www.yna.co.kr/view/AKR20261225016900009",
       "pubDate": "Fri, 25 Dec 2026 08:59:42 +0900"
-    },
-    {
-      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-      "link": "https://www.yna.co.kr/view/AKR20261224157700002",
-      "pubDate": "Fri, 25 Dec 2026 08:05:45 +0900"
-    },
-    {
-      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-      "link": "https://www.yna.co.kr/view/AKR20261224174600002",
-      "pubDate": "Fri, 25 Dec 2026 08:00:01 +0900"
     }
   ]
 }
