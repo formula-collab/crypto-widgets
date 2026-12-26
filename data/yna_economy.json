@@ -1,8 +1,38 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798241962,
+  "updated_at_unix": 1798256446,
   "items": [
+    {
+      "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
+      "link": "https://www.yna.co.kr/view/AKR20261224156400030",
+      "pubDate": "Sat, 26 Dec 2026 11:18:25 +0900"
+    },
+    {
+      "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225062800030",
+      "pubDate": "Sat, 26 Dec 2026 11:08:01 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20261226023700011",
+      "pubDate": "Sat, 26 Dec 2026 10:34:50 +0900"
+    },
+    {
+      "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
+      "link": "https://www.yna.co.kr/view/AKR20261224121800061",
+      "pubDate": "Sat, 26 Dec 2026 09:09:00 +0900"
+    },
+    {
+      "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+      "link": "https://www.yna.co.kr/view/AKR20261225000500002",
+      "pubDate": "Sat, 26 Dec 2026 09:00:01 +0900"
+    },
+    {
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+      "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "pubDate": "Sat, 26 Dec 2026 08:54:16 +0900"
+    },
     {
       "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
       "link": "https://www.yna.co.kr/view/AKR20261224115800052",
@@ -122,36 +152,6 @@
       "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
       "link": "https://www.yna.co.kr/view/AKR20261224174600002",
       "pubDate": "Fri, 25 Dec 2026 08:00:01 +0900"
-    },
-    {
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "link": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "pubDate": "Fri, 25 Dec 2026 07:05:00 +0900"
-    },
-    {
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "link": "https://www.yna.co.kr/view/AKR20261224132900030",
-      "pubDate": "Fri, 25 Dec 2026 07:00:03 +0900"
-    },
-    {
-      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
-      "link": "https://www.yna.co.kr/view/AKR20261224149600030",
-      "pubDate": "Fri, 25 Dec 2026 06:20:00 +0900"
-    },
-    {
-      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
-      "link": "https://www.yna.co.kr/view/AKR20261223142600055",
-      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
-    },
-    {
-      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
-      "link": "https://www.yna.co.kr/view/AKR20261224133300003",
-      "pubDate": "Fri, 25 Dec 2026 06:01:01 +0900"
-    },
-    {
-      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
-      "link": "https://www.yna.co.kr/view/AKR20261225006100072",
-      "pubDate": "Fri, 25 Dec 2026 05:32:07 +0900"
     }
   ]
 }
