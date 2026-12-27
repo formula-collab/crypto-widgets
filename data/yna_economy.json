@@ -1,8 +1,28 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798351722,
+  "updated_at_unix": 1798379040,
   "items": [
+    {
+      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261227061700002",
+      "pubDate": "Sun, 27 Dec 2026 21:36:50 +0900"
+    },
+    {
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "pubDate": "Sun, 27 Dec 2026 19:03:13 +0900"
+    },
+    {
+      "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261227039151053",
+      "pubDate": "Sun, 27 Dec 2026 16:18:21 +0900"
+    },
+    {
+      "title": "4분기 서울 오피스텔 오름세 확대…수도권, 상승 전환",
+      "link": "https://www.yna.co.kr/view/AKR20261227043000003",
+      "pubDate": "Sun, 27 Dec 2026 16:05:39 +0900"
+    },
     {
       "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금",
       "link": "https://www.yna.co.kr/view/AKR20261227039100053",
@@ -132,26 +152,6 @@
       "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
       "link": "https://www.yna.co.kr/view/AKR20261227021200055",
       "pubDate": "Sun, 27 Dec 2026 10:19:19 +0900"
-    },
-    {
-      "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
-      "link": "https://www.yna.co.kr/view/AKR20261227018800030",
-      "pubDate": "Sun, 27 Dec 2026 10:13:11 +0900"
-    },
-    {
-      "title": "춘천시 2029년 인구 30만명 목표…인구전략위원회 출범",
-      "link": "https://www.yna.co.kr/view/AKR20261224155200062",
-      "pubDate": "Sun, 27 Dec 2026 10:10:01 +0900"
-    },
-    {
-      "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
-      "link": "https://www.yna.co.kr/view/AKR20261227016300030",
-      "pubDate": "Sun, 27 Dec 2026 09:31:55 +0900"
-    },
-    {
-      "title": "송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리",
-      "link": "https://www.yna.co.kr/view/AKR20261227016100004",
-      "pubDate": "Sun, 27 Dec 2026 09:30:01 +0900"
     }
   ]
 }
