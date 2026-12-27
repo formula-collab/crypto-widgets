@@ -1,8 +1,38 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798396656,
+  "updated_at_unix": 1798411303,
   "items": [
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261228011000011",
+      "pubDate": "Mon, 28 Dec 2026 07:30:00 +0900"
+    },
+    {
+      "title": "스타트업 10곳 중 8곳 \"일본과 협력필요…파트너 연계 지원해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261227044100003",
+      "pubDate": "Mon, 28 Dec 2026 07:00:03 +0900"
+    },
+    {
+      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "link": "https://www.yna.co.kr/view/AKR20261224146500002",
+      "pubDate": "Mon, 28 Dec 2026 06:45:00 +0900"
+    },
+    {
+      "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
+      "link": "https://www.yna.co.kr/view/AKR20261227034100002",
+      "pubDate": "Mon, 28 Dec 2026 06:13:01 +0900"
+    },
+    {
+      "title": "연말특수 실종에…국내 기업 새해 첫달 경기전망 기대보다 우려",
+      "link": "https://www.yna.co.kr/view/AKR20261227028200003",
+      "pubDate": "Mon, 28 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "title": "보기 힘들어진 4㎏ 아기…100명 중 2명도 안 돼",
+      "link": "https://www.yna.co.kr/view/AKR20261224175100002",
+      "pubDate": "Mon, 28 Dec 2026 05:57:00 +0900"
+    },
     {
       "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
       "link": "https://www.yna.co.kr/view/AKR20261227061700002",
@@ -122,36 +152,6 @@
       "title": "국립해양조사원, 재난·재해 '초고성능 컴퓨팅 전문센터' 지정",
       "link": "https://www.yna.co.kr/view/AKR20261227015400051",
       "pubDate": "Sun, 27 Dec 2026 11:00:04 +0900"
-    },
-    {
-      "title": "올해 건축 행정 우수 지자체에 대구·경남 등 19곳",
-      "link": "https://www.yna.co.kr/view/AKR20261227020700003",
-      "pubDate": "Sun, 27 Dec 2026 11:00:03 +0900"
-    },
-    {
-      "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261227017500003",
-      "pubDate": "Sun, 27 Dec 2026 11:00:02 +0900"
-    },
-    {
-      "title": "전남광주 시민이 뽑은 최고 정책 호남 반도체 클러스터",
-      "link": "https://www.yna.co.kr/view/AKR20261227023000054",
-      "pubDate": "Sun, 27 Dec 2026 10:44:14 +0900"
-    },
-    {
-      "title": "대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261227021800053",
-      "pubDate": "Sun, 27 Dec 2026 10:30:04 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20261227020800011",
-      "pubDate": "Sun, 27 Dec 2026 10:30:01 +0900"
-    },
-    {
-      "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
-      "link": "https://www.yna.co.kr/view/AKR20261227021200055",
-      "pubDate": "Sun, 27 Dec 2026 10:19:19 +0900"
     }
   ]
 }
