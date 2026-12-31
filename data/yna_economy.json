@@ -1,8 +1,108 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798704947,
+  "updated_at_unix": 1798734868,
   "items": [
+    {
+      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231082300030",
+      "pubDate": "Fri, 1 Jan 2027 00:00:12 +0900"
+    },
+    {
+      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231108500530",
+      "pubDate": "Fri, 1 Jan 2027 00:00:10 +0900"
+    },
+    {
+      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+      "link": "https://www.yna.co.kr/view/AKR20261231162700530",
+      "pubDate": "Thu, 31 Dec 2026 21:35:00 +0900"
+    },
+    {
+      "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
+      "link": "https://www.yna.co.kr/view/AKR20261231157300054",
+      "pubDate": "Thu, 31 Dec 2026 19:31:43 +0900"
+    },
+    {
+      "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231156300001",
+      "pubDate": "Thu, 31 Dec 2026 19:18:00 +0900"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231082051003",
+      "pubDate": "Thu, 31 Dec 2026 19:01:13 +0900"
+    },
+    {
+      "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231135451003",
+      "pubDate": "Thu, 31 Dec 2026 18:47:43 +0900"
+    },
+    {
+      "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20261231152800002",
+      "pubDate": "Thu, 31 Dec 2026 18:46:03 +0900"
+    },
+    {
+      "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261231151100009",
+      "pubDate": "Thu, 31 Dec 2026 18:41:33 +0900"
+    },
+    {
+      "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
+      "link": "https://www.yna.co.kr/view/AKR20261231150300003",
+      "pubDate": "Thu, 31 Dec 2026 18:31:40 +0900"
+    },
+    {
+      "title": "[인사] 국가데이터처",
+      "link": "https://www.yna.co.kr/view/AKR20261231142900002",
+      "pubDate": "Thu, 31 Dec 2026 18:28:43 +0900"
+    },
+    {
+      "title": "김철회 농협손보 신임 대표 취임…\"현장경영 강화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231149100002",
+      "pubDate": "Thu, 31 Dec 2026 18:28:27 +0900"
+    },
+    {
+      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231146551030",
+      "pubDate": "Thu, 31 Dec 2026 18:27:34 +0900"
+    },
+    {
+      "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
+      "link": "https://www.yna.co.kr/view/AKR20261231127700003",
+      "pubDate": "Thu, 31 Dec 2026 18:00:10 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "link": "https://www.yna.co.kr/view/AKR20261231141100011",
+      "pubDate": "Thu, 31 Dec 2026 18:00:01 +0900"
+    },
+    {
+      "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+      "link": "https://www.yna.co.kr/view/AKR20261231135400003",
+      "pubDate": "Thu, 31 Dec 2026 18:00:00 +0900"
+    },
+    {
+      "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
+      "link": "https://www.yna.co.kr/view/AKR20261231146500030",
+      "pubDate": "Thu, 31 Dec 2026 17:51:20 +0900"
+    },
+    {
+      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+      "pubDate": "Thu, 31 Dec 2026 17:45:58 +0900"
+    },
+    {
+      "title": "[신년사] 이병선 속초시장 \"민생경제 회복과 삶의 질 향상 집중\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231144800062",
+      "pubDate": "Thu, 31 Dec 2026 17:38:57 +0900"
+    },
+    {
+      "title": "롯데손보, 임시주총서 무상감자 승인…재무구조 개선",
+      "link": "https://www.yna.co.kr/view/AKR20261231141900002",
+      "pubDate": "Thu, 31 Dec 2026 17:19:50 +0900"
+    },
     {
       "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
       "link": "https://www.yna.co.kr/view/AKR20261231134800002",
@@ -52,106 +152,6 @@
       "title": "[코인인사이트] 올해 비트코인 성적표는…하락 길어지고 낙폭 작아져",
       "link": "https://www.yna.co.kr/view/AKR20261231124600002",
       "pubDate": "Thu, 31 Dec 2026 16:13:38 +0900"
-    },
-    {
-      "title": "[인사] 우리투자증권",
-      "link": "https://www.yna.co.kr/view/AKR20261231128800008",
-      "pubDate": "Thu, 31 Dec 2026 16:13:23 +0900"
-    },
-    {
-      "title": "농식품부, 한파·강설 상황 점검…충남·호남·제주 집중 관리",
-      "link": "https://www.yna.co.kr/view/AKR20261231126300030",
-      "pubDate": "Thu, 31 Dec 2026 16:11:01 +0900"
-    },
-    {
-      "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-      "link": "https://www.yna.co.kr/view/AKR20261231126600002",
-      "pubDate": "Thu, 31 Dec 2026 16:09:57 +0900"
-    },
-    {
-      "title": "'깜깜이 진료비·분쟁 손본다'…정부, 동물 의료종합계획 확정",
-      "link": "https://www.yna.co.kr/view/AKR20261231124900030",
-      "pubDate": "Thu, 31 Dec 2026 16:06:41 +0900"
-    },
-    {
-      "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231126100008",
-      "pubDate": "Thu, 31 Dec 2026 16:06:16 +0900"
-    },
-    {
-      "title": "창원 단감말랭이 미국 첫 수출…1만2천봉 선적",
-      "link": "https://www.yna.co.kr/view/AKR20261231123300052",
-      "pubDate": "Thu, 31 Dec 2026 16:05:57 +0900"
-    },
-    {
-      "title": "외국환시세(12월31일·15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261231118900002",
-      "pubDate": "Thu, 31 Dec 2026 15:41:00 +0900"
-    },
-    {
-      "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261231118000002",
-      "pubDate": "Thu, 31 Dec 2026 15:32:09 +0900"
-    },
-    {
-      "title": "[인사] 우리자산운용",
-      "link": "https://www.yna.co.kr/view/AKR20261231115100002",
-      "pubDate": "Thu, 31 Dec 2026 15:20:23 +0900"
-    },
-    {
-      "title": "법원, 채무자 가상자산도 들여다본다…재산조회 대상 확대 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261231112800002",
-      "pubDate": "Thu, 31 Dec 2026 15:20:08 +0900"
-    },
-    {
-      "title": "[인사] 국세청",
-      "link": "https://www.yna.co.kr/view/AKR20261231114200002",
-      "pubDate": "Thu, 31 Dec 2026 15:15:54 +0900"
-    },
-    {
-      "title": "새해 은행 대출 문턱 낮아진다…신한·우리·하나 신용대출 확대(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20261231050052002",
-      "pubDate": "Thu, 31 Dec 2026 15:15:35 +0900"
-    },
-    {
-      "title": "[경제스냅] 서민금융진흥원, 신규 정책서민금융상품 명칭 공모",
-      "link": "https://www.yna.co.kr/view/AKR20261231111100002",
-      "pubDate": "Thu, 31 Dec 2026 15:12:10 +0900"
-    },
-    {
-      "title": "울산 동구, 노동복지기금 긴급융자 요건 완화하고 한도 높여",
-      "link": "https://www.yna.co.kr/view/AKR20261231108900057",
-      "pubDate": "Thu, 31 Dec 2026 15:03:26 +0900"
-    },
-    {
-      "title": "돔구장 유치 불발…수원 \"자체 추진\"·광명 \"도약 밑거름\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231108300061",
-      "pubDate": "Thu, 31 Dec 2026 15:00:08 +0900"
-    },
-    {
-      "title": "특허심판원, 초고속심사 특허 취소신청 '우선심리' 내년 신설",
-      "link": "https://www.yna.co.kr/view/AKR20261231104000063",
-      "pubDate": "Thu, 31 Dec 2026 14:40:55 +0900"
-    },
-    {
-      "title": "횡성경찰, 외국인 계절근로자 고용 농가 240명 예방교육",
-      "link": "https://www.yna.co.kr/view/AKR20261231106000062",
-      "pubDate": "Thu, 31 Dec 2026 14:36:40 +0900"
-    },
-    {
-      "title": "경북도, 새해 중소기업 해외 마케팅에 118억원 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261231104200053",
-      "pubDate": "Thu, 31 Dec 2026 14:31:37 +0900"
-    },
-    {
-      "title": "한은·예보 등 6개 기관 노조 광화문 집결…\"지방이전 재검토\"(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231079551002",
-      "pubDate": "Thu, 31 Dec 2026 14:31:32 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-      "link": "https://www.yna.co.kr/view/AKR20261231102100011",
-      "pubDate": "Thu, 31 Dec 2026 14:30:00 +0900"
     }
   ]
 }
