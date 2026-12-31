@@ -1,8 +1,93 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798734868,
+  "updated_at_unix": 1798755776,
   "items": [
+    {
+      "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
+      "link": "https://www.yna.co.kr/view/AKR20261230171700002",
+      "pubDate": "Fri, 1 Jan 2027 07:13:02 +0900"
+    },
+    {
+      "title": "중동 수주 급감하자 해외건설 수주 5년만에 최저",
+      "link": "https://www.yna.co.kr/view/AKR20261231147700003",
+      "pubDate": "Fri, 1 Jan 2027 07:05:01 +0900"
+    },
+    {
+      "title": "[해양수도 부산 1년] ② 해수부 기능 강화·기업 집적 등 과제 산적",
+      "link": "https://www.yna.co.kr/view/AKR20261230101300051",
+      "pubDate": "Fri, 1 Jan 2027 07:02:01 +0900"
+    },
+    {
+      "title": "[해양수도 부산 1년] ① 기업·사람 모이고 일자리 늘었다",
+      "link": "https://www.yna.co.kr/view/AKR20261230101200051",
+      "pubDate": "Fri, 1 Jan 2027 07:02:01 +0900"
+    },
+    {
+      "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+      "link": "https://www.yna.co.kr/view/AKR20261230022800030",
+      "pubDate": "Fri, 1 Jan 2027 07:00:02 +0900"
+    },
+    {
+      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
+      "link": "https://www.yna.co.kr/view/AKR20270101010800072",
+      "pubDate": "Fri, 1 Jan 2027 06:12:54 +0900"
+    },
+    {
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+      "pubDate": "Fri, 1 Jan 2027 06:10:00 +0900"
+    },
+    {
+      "title": "작년 회사채 AAA만 '나홀로' 증가…\"자금조달 다변화·특수요인 탓\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231084400008",
+      "pubDate": "Fri, 1 Jan 2027 06:05:01 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231164400002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:07 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
+      "link": "https://www.yna.co.kr/view/AKR20261231151800002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:05 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231163200002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:05 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
+      "link": "https://www.yna.co.kr/view/AKR20261231156400002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:03 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231142000002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:02 +0900"
+    },
+    {
+      "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231112600002",
+      "pubDate": "Fri, 1 Jan 2027 06:01:01 +0900"
+    },
+    {
+      "title": "전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료",
+      "link": "https://www.yna.co.kr/view/AKR20261231146900003",
+      "pubDate": "Fri, 1 Jan 2027 06:01:00 +0900"
+    },
+    {
+      "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
+      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
+      "pubDate": "Fri, 1 Jan 2027 06:00:16 +0900"
+    },
+    {
+      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+      "link": "https://www.yna.co.kr/view/AKR20261231145500002",
+      "pubDate": "Fri, 1 Jan 2027 05:35:03 +0900"
+    },
     {
       "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
       "link": "https://www.yna.co.kr/view/AKR20261231082300030",
@@ -67,91 +152,6 @@
       "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
       "link": "https://www.yna.co.kr/view/AKR20261231146551030",
       "pubDate": "Thu, 31 Dec 2026 18:27:34 +0900"
-    },
-    {
-      "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
-      "link": "https://www.yna.co.kr/view/AKR20261231127700003",
-      "pubDate": "Thu, 31 Dec 2026 18:00:10 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261231141100011",
-      "pubDate": "Thu, 31 Dec 2026 18:00:01 +0900"
-    },
-    {
-      "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
-      "link": "https://www.yna.co.kr/view/AKR20261231135400003",
-      "pubDate": "Thu, 31 Dec 2026 18:00:00 +0900"
-    },
-    {
-      "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
-      "link": "https://www.yna.co.kr/view/AKR20261231146500030",
-      "pubDate": "Thu, 31 Dec 2026 17:51:20 +0900"
-    },
-    {
-      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
-      "pubDate": "Thu, 31 Dec 2026 17:45:58 +0900"
-    },
-    {
-      "title": "[신년사] 이병선 속초시장 \"민생경제 회복과 삶의 질 향상 집중\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231144800062",
-      "pubDate": "Thu, 31 Dec 2026 17:38:57 +0900"
-    },
-    {
-      "title": "롯데손보, 임시주총서 무상감자 승인…재무구조 개선",
-      "link": "https://www.yna.co.kr/view/AKR20261231141900002",
-      "pubDate": "Thu, 31 Dec 2026 17:19:50 +0900"
-    },
-    {
-      "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231134800002",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0900"
-    },
-    {
-      "title": "[인사] 부산은행",
-      "link": "https://www.yna.co.kr/view/AKR20261231136500051",
-      "pubDate": "Thu, 31 Dec 2026 16:55:02 +0900"
-    },
-    {
-      "title": "국고채 금리 일제히 보합 …3년물 올해 56bp 상승",
-      "link": "https://www.yna.co.kr/view/AKR20261231135551008",
-      "pubDate": "Thu, 31 Dec 2026 16:52:02 +0900"
-    },
-    {
-      "title": "[인사] 현대해상",
-      "link": "https://www.yna.co.kr/view/AKR20261231136200002",
-      "pubDate": "Thu, 31 Dec 2026 16:48:27 +0900"
-    },
-    {
-      "title": "[인사] BNK금융지주",
-      "link": "https://www.yna.co.kr/view/AKR20261231135700051",
-      "pubDate": "Thu, 31 Dec 2026 16:46:50 +0900"
-    },
-    {
-      "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-      "link": "https://www.yna.co.kr/view/AKR20261231123500003",
-      "pubDate": "Thu, 31 Dec 2026 16:44:24 +0900"
-    },
-    {
-      "title": "연말연시 해킹 경계령…금감원, 전 금융권 대비태세 강화 주문",
-      "link": "https://www.yna.co.kr/view/AKR20261231131200002",
-      "pubDate": "Thu, 31 Dec 2026 16:28:55 +0900"
-    },
-    {
-      "title": "[신년사] 황종우 해수장관 \"북극항로 시범운항 다양화…해양수도권 육성\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231127900051",
-      "pubDate": "Thu, 31 Dec 2026 16:22:43 +0900"
-    },
-    {
-      "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고방안 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261231123000003",
-      "pubDate": "Thu, 31 Dec 2026 16:17:34 +0900"
-    },
-    {
-      "title": "[코인인사이트] 올해 비트코인 성적표는…하락 길어지고 낙폭 작아져",
-      "link": "https://www.yna.co.kr/view/AKR20261231124600002",
-      "pubDate": "Thu, 31 Dec 2026 16:13:38 +0900"
     }
   ]
 }
