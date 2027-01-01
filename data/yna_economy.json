@@ -1,8 +1,138 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798755776,
+  "updated_at_unix": 1798772239,
   "items": [
+    {
+      "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20270101023953003",
+      "pubDate": "Fri, 1 Jan 2027 11:54:16 +0900"
+    },
+    {
+      "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
+      "link": "https://www.yna.co.kr/view/AKR20270101038200073",
+      "pubDate": "Fri, 1 Jan 2027 11:50:13 +0900"
+    },
+    {
+      "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+      "link": "https://www.yna.co.kr/view/AKR20270101032500003",
+      "pubDate": "Fri, 1 Jan 2027 11:14:45 +0900"
+    },
+    {
+      "title": "박홍근 \"다투는 사이 민생 뒷전 안 돼…양극화 완화 집중\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101034200002",
+      "pubDate": "Fri, 1 Jan 2027 10:51:39 +0900"
+    },
+    {
+      "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20270101023952003",
+      "pubDate": "Fri, 1 Jan 2027 10:41:11 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20270101030300011",
+      "pubDate": "Fri, 1 Jan 2027 10:30:00 +0900"
+    },
+    {
+      "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101028900003",
+      "pubDate": "Fri, 1 Jan 2027 10:14:15 +0900"
+    },
+    {
+      "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+      "link": "https://www.yna.co.kr/view/AKR20270101030600003",
+      "pubDate": "Fri, 1 Jan 2027 10:10:52 +0900"
+    },
+    {
+      "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101026600030",
+      "pubDate": "Fri, 1 Jan 2027 09:56:51 +0900"
+    },
+    {
+      "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+      "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+      "pubDate": "Fri, 1 Jan 2027 09:48:07 +0900"
+    },
+    {
+      "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+      "link": "https://www.yna.co.kr/view/AKR20270101023951003",
+      "pubDate": "Fri, 1 Jan 2027 09:30:35 +0900"
+    },
+    {
+      "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
+      "link": "https://www.yna.co.kr/view/AKR20270101025600003",
+      "pubDate": "Fri, 1 Jan 2027 09:05:55 +0900"
+    },
+    {
+      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20270101024900003",
+      "pubDate": "Fri, 1 Jan 2027 09:04:57 +0900"
+    },
+    {
+      "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+      "link": "https://www.yna.co.kr/view/AKR20270101025400003",
+      "pubDate": "Fri, 1 Jan 2027 09:04:39 +0900"
+    },
+    {
+      "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
+      "link": "https://www.yna.co.kr/view/AKR20270101024000003",
+      "pubDate": "Fri, 1 Jan 2027 09:01:14 +0900"
+    },
+    {
+      "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
+      "link": "https://www.yna.co.kr/view/AKR20270101023900003",
+      "pubDate": "Fri, 1 Jan 2027 09:00:21 +0900"
+    },
+    {
+      "title": "고가 피규어 수입하며 세관에 허위 신고한 40대 벌금형",
+      "link": "https://www.yna.co.kr/view/AKR20261231094100051",
+      "pubDate": "Fri, 1 Jan 2027 09:00:06 +0900"
+    },
+    {
+      "title": "[신년사] 주병기 \"식품·에너지·교육·주거 등 민생분야 집중 감시\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231168400002",
+      "pubDate": "Fri, 1 Jan 2027 09:00:02 +0900"
+    },
+    {
+      "title": "[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101023300003",
+      "pubDate": "Fri, 1 Jan 2027 09:00:00 +0900"
+    },
+    {
+      "title": "경산시, 일자리 종합계획 마련…\"2030년까지 고용률 64% 달성\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231128900053",
+      "pubDate": "Fri, 1 Jan 2027 08:53:00 +0900"
+    },
+    {
+      "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+      "link": "https://www.yna.co.kr/view/AKR20261231103900052",
+      "pubDate": "Fri, 1 Jan 2027 08:35:00 +0900"
+    },
+    {
+      "title": "BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261230108600051",
+      "pubDate": "Fri, 1 Jan 2027 08:00:04 +0900"
+    },
+    {
+      "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용",
+      "link": "https://www.yna.co.kr/view/AKR20261231122500530",
+      "pubDate": "Fri, 1 Jan 2027 08:00:03 +0900"
+    },
+    {
+      "title": "12월 기름값, 이란전쟁 이후 최저…작년 3월보다 낮아져",
+      "link": "https://www.yna.co.kr/view/AKR20270101016100003",
+      "pubDate": "Fri, 1 Jan 2027 07:58:53 +0900"
+    },
+    {
+      "title": "작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까",
+      "link": "https://www.yna.co.kr/view/AKR20261229168000002",
+      "pubDate": "Fri, 1 Jan 2027 07:33:00 +0900"
+    },
+    {
+      "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
+      "link": "https://www.yna.co.kr/view/AKR20270101015400009",
+      "pubDate": "Fri, 1 Jan 2027 07:18:21 +0900"
+    },
     {
       "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
       "link": "https://www.yna.co.kr/view/AKR20261230171700002",
@@ -22,136 +152,6 @@
       "title": "[해양수도 부산 1년] ① 기업·사람 모이고 일자리 늘었다",
       "link": "https://www.yna.co.kr/view/AKR20261230101200051",
       "pubDate": "Fri, 1 Jan 2027 07:02:01 +0900"
-    },
-    {
-      "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
-      "link": "https://www.yna.co.kr/view/AKR20261230022800030",
-      "pubDate": "Fri, 1 Jan 2027 07:00:02 +0900"
-    },
-    {
-      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
-      "link": "https://www.yna.co.kr/view/AKR20270101010800072",
-      "pubDate": "Fri, 1 Jan 2027 06:12:54 +0900"
-    },
-    {
-      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
-      "link": "https://www.yna.co.kr/view/AKR20261231077600008",
-      "pubDate": "Fri, 1 Jan 2027 06:10:00 +0900"
-    },
-    {
-      "title": "작년 회사채 AAA만 '나홀로' 증가…\"자금조달 다변화·특수요인 탓\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231084400008",
-      "pubDate": "Fri, 1 Jan 2027 06:05:01 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231164400002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:07 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
-      "link": "https://www.yna.co.kr/view/AKR20261231151800002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:05 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231163200002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:05 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
-      "link": "https://www.yna.co.kr/view/AKR20261231156400002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:03 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231142000002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:02 +0900"
-    },
-    {
-      "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231112600002",
-      "pubDate": "Fri, 1 Jan 2027 06:01:01 +0900"
-    },
-    {
-      "title": "전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료",
-      "link": "https://www.yna.co.kr/view/AKR20261231146900003",
-      "pubDate": "Fri, 1 Jan 2027 06:01:00 +0900"
-    },
-    {
-      "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
-      "pubDate": "Fri, 1 Jan 2027 06:00:16 +0900"
-    },
-    {
-      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
-      "link": "https://www.yna.co.kr/view/AKR20261231145500002",
-      "pubDate": "Fri, 1 Jan 2027 05:35:03 +0900"
-    },
-    {
-      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231082300030",
-      "pubDate": "Fri, 1 Jan 2027 00:00:12 +0900"
-    },
-    {
-      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231108500530",
-      "pubDate": "Fri, 1 Jan 2027 00:00:10 +0900"
-    },
-    {
-      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
-      "link": "https://www.yna.co.kr/view/AKR20261231162700530",
-      "pubDate": "Thu, 31 Dec 2026 21:35:00 +0900"
-    },
-    {
-      "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
-      "link": "https://www.yna.co.kr/view/AKR20261231157300054",
-      "pubDate": "Thu, 31 Dec 2026 19:31:43 +0900"
-    },
-    {
-      "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231156300001",
-      "pubDate": "Thu, 31 Dec 2026 19:18:00 +0900"
-    },
-    {
-      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231082051003",
-      "pubDate": "Thu, 31 Dec 2026 19:01:13 +0900"
-    },
-    {
-      "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231135451003",
-      "pubDate": "Thu, 31 Dec 2026 18:47:43 +0900"
-    },
-    {
-      "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
-      "link": "https://www.yna.co.kr/view/AKR20261231152800002",
-      "pubDate": "Thu, 31 Dec 2026 18:46:03 +0900"
-    },
-    {
-      "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
-      "link": "https://www.yna.co.kr/view/AKR20261231151100009",
-      "pubDate": "Thu, 31 Dec 2026 18:41:33 +0900"
-    },
-    {
-      "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
-      "link": "https://www.yna.co.kr/view/AKR20261231150300003",
-      "pubDate": "Thu, 31 Dec 2026 18:31:40 +0900"
-    },
-    {
-      "title": "[인사] 국가데이터처",
-      "link": "https://www.yna.co.kr/view/AKR20261231142900002",
-      "pubDate": "Thu, 31 Dec 2026 18:28:43 +0900"
-    },
-    {
-      "title": "김철회 농협손보 신임 대표 취임…\"현장경영 강화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231149100002",
-      "pubDate": "Thu, 31 Dec 2026 18:28:27 +0900"
-    },
-    {
-      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261231146551030",
-      "pubDate": "Thu, 31 Dec 2026 18:27:34 +0900"
     }
   ]
 }
