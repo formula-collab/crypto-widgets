@@ -1,8 +1,13 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798799645,
+  "updated_at_unix": 1798828693,
   "items": [
+    {
+      "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+      "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+      "pubDate": "Fri, 1 Jan 2027 19:48:43 +0900"
+    },
     {
       "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
       "link": "https://www.yna.co.kr/view/AKR20270101062200002",
@@ -147,11 +152,6 @@
       "title": "작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까",
       "link": "https://www.yna.co.kr/view/AKR20261229168000002",
       "pubDate": "Fri, 1 Jan 2027 07:33:00 +0900"
-    },
-    {
-      "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
-      "link": "https://www.yna.co.kr/view/AKR20270101015400009",
-      "pubDate": "Fri, 1 Jan 2027 07:18:21 +0900"
     }
   ]
 }
