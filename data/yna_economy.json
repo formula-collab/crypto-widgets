@@ -1,8 +1,28 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798772239,
+  "updated_at_unix": 1798799645,
   "items": [
+    {
+      "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+      "link": "https://www.yna.co.kr/view/AKR20270101062200002",
+      "pubDate": "Fri, 1 Jan 2027 18:48:47 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+      "pubDate": "Fri, 1 Jan 2027 15:00:00 +0900"
+    },
+    {
+      "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
+      "link": "https://www.yna.co.kr/view/AKR20270101045100546",
+      "pubDate": "Fri, 1 Jan 2027 14:04:31 +0900"
+    },
+    {
+      "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
+      "link": "https://www.yna.co.kr/view/AKR20270101040400030",
+      "pubDate": "Fri, 1 Jan 2027 12:59:42 +0900"
+    },
     {
       "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
       "link": "https://www.yna.co.kr/view/AKR20270101023953003",
@@ -132,26 +152,6 @@
       "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
       "link": "https://www.yna.co.kr/view/AKR20270101015400009",
       "pubDate": "Fri, 1 Jan 2027 07:18:21 +0900"
-    },
-    {
-      "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
-      "link": "https://www.yna.co.kr/view/AKR20261230171700002",
-      "pubDate": "Fri, 1 Jan 2027 07:13:02 +0900"
-    },
-    {
-      "title": "중동 수주 급감하자 해외건설 수주 5년만에 최저",
-      "link": "https://www.yna.co.kr/view/AKR20261231147700003",
-      "pubDate": "Fri, 1 Jan 2027 07:05:01 +0900"
-    },
-    {
-      "title": "[해양수도 부산 1년] ② 해수부 기능 강화·기업 집적 등 과제 산적",
-      "link": "https://www.yna.co.kr/view/AKR20261230101300051",
-      "pubDate": "Fri, 1 Jan 2027 07:02:01 +0900"
-    },
-    {
-      "title": "[해양수도 부산 1년] ① 기업·사람 모이고 일자리 늘었다",
-      "link": "https://www.yna.co.kr/view/AKR20261230101200051",
-      "pubDate": "Fri, 1 Jan 2027 07:02:01 +0900"
     }
   ]
 }
