@@ -1,8 +1,18 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798872734,
+  "updated_at_unix": 1798898941,
   "items": [
+    {
+      "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+      "link": "https://www.yna.co.kr/view/AKR20270102067100002",
+      "pubDate": "Sat, 2 Jan 2027 19:03:22 +0900"
+    },
+    {
+      "title": "제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동",
+      "link": "https://www.yna.co.kr/view/AKR20270102066000030",
+      "pubDate": "Sat, 2 Jan 2027 18:32:45 +0900"
+    },
     {
       "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
       "link": "https://www.yna.co.kr/view/AKR20270101054400002",
@@ -142,16 +152,6 @@
       "title": "정용진 회장, 트럼프 신년행사 참석…머스크·루비오 등 교류",
       "link": "https://www.yna.co.kr/view/AKR20270101040400030",
       "pubDate": "Fri, 1 Jan 2027 12:59:42 +0900"
-    },
-    {
-      "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
-      "link": "https://www.yna.co.kr/view/AKR20270101023953003",
-      "pubDate": "Fri, 1 Jan 2027 11:54:16 +0900"
-    },
-    {
-      "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
-      "link": "https://www.yna.co.kr/view/AKR20270101038200073",
-      "pubDate": "Fri, 1 Jan 2027 11:50:13 +0900"
     }
   ]
 }
