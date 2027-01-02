@@ -1,8 +1,33 @@
 {
   "source": "Yonhap News RSS (Economy)",
   "rss_url": "https://www.yna.co.kr/rss/economy.xml",
-  "updated_at_unix": 1798849286,
+  "updated_at_unix": 1798872734,
   "items": [
+    {
+      "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+      "link": "https://www.yna.co.kr/view/AKR20270101054400002",
+      "pubDate": "Sat, 2 Jan 2027 13:00:01 +0900"
+    },
+    {
+      "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
+      "link": "https://www.yna.co.kr/view/AKR20261230061100980",
+      "pubDate": "Sat, 2 Jan 2027 10:30:03 +0900"
+    },
+    {
+      "title": "[마이더스] 법인 대표의 1월…개정 세법으로 점검할 3가지",
+      "link": "https://www.yna.co.kr/view/AKR20261230062800980",
+      "pubDate": "Sat, 2 Jan 2027 10:30:02 +0900"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+      "link": "https://www.yna.co.kr/view/AKR20270102031000011",
+      "pubDate": "Sat, 2 Jan 2027 10:30:00 +0900"
+    },
+    {
+      "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
+      "link": "https://www.yna.co.kr/view/AKR20261231085600017",
+      "pubDate": "Sat, 2 Jan 2027 10:00:03 +0900"
+    },
     {
       "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
       "link": "https://www.yna.co.kr/view/AKR20261231122600054",
@@ -127,31 +152,6 @@
       "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
       "link": "https://www.yna.co.kr/view/AKR20270101038200073",
       "pubDate": "Fri, 1 Jan 2027 11:50:13 +0900"
-    },
-    {
-      "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
-      "link": "https://www.yna.co.kr/view/AKR20270101032500003",
-      "pubDate": "Fri, 1 Jan 2027 11:14:45 +0900"
-    },
-    {
-      "title": "박홍근 \"다투는 사이 민생 뒷전 안 돼…양극화 완화 집중\"",
-      "link": "https://www.yna.co.kr/view/AKR20270101034200002",
-      "pubDate": "Fri, 1 Jan 2027 10:51:39 +0900"
-    },
-    {
-      "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20270101023952003",
-      "pubDate": "Fri, 1 Jan 2027 10:41:11 +0900"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "link": "https://www.yna.co.kr/view/AKR20270101030300011",
-      "pubDate": "Fri, 1 Jan 2027 10:30:00 +0900"
-    },
-    {
-      "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
-      "link": "https://www.yna.co.kr/view/AKR20270101028900003",
-      "pubDate": "Fri, 1 Jan 2027 10:14:15 +0900"
     }
   ]
 }
